@@ -1,0 +1,1351 @@
+[
+  {
+    "id": "mercado-libre",
+    "name": "Mercado Libre",
+    "category": "comercio electrónico",
+    "selected": {
+      "entityId": "Q950419",
+      "label": "Mercado Libre",
+      "description": "compañía de comercio electrónico argentina",
+      "score": 31,
+      "files": [
+        "Mercado Libre wordmark (Spanish version).svg"
+      ]
+    },
+    "candidates": [
+      {
+        "entityId": "Q950419",
+        "label": "Mercado Libre",
+        "description": "compañía de comercio electrónico argentina",
+        "score": 31,
+        "files": [
+          "Mercado Libre wordmark (Spanish version).svg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ypf",
+    "name": "YPF",
+    "category": "energía",
+    "selected": {
+      "entityId": "Q2006989",
+      "label": "Yacimientos Petrolíferos Fiscales",
+      "description": "empresa de petróleo argentina",
+      "score": 29,
+      "files": [
+        "Logo de YPF.svg"
+      ]
+    },
+    "candidates": [
+      {
+        "entityId": "Q2006989",
+        "label": "Yacimientos Petrolíferos Fiscales",
+        "description": "empresa de petróleo argentina",
+        "score": 29,
+        "files": [
+          "Logo de YPF.svg"
+        ]
+      },
+      {
+        "entityId": "Q6086950",
+        "label": "Pro Racing",
+        "description": "Equipo argentino de automovilismo",
+        "score": 13,
+        "files": [
+          "Pro Racing logo.png"
+        ]
+      },
+      {
+        "entityId": "Q1807091",
+        "label": "Yacimientos Petrolíferos Fiscales Bolivianos",
+        "description": "empresa estatal boliviana de petróleo y gas",
+        "score": 0,
+        "files": [
+          "YPFB Logo.svg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arcor",
+    "name": "Arcor",
+    "category": "alimentos",
+    "selected": {
+      "entityId": "Q380022",
+      "label": "Grupo Arcor",
+      "description": "multinacional alimentaria de Argentina",
+      "score": 13,
+      "files": [
+        "Grupo arcor logo.svg"
+      ]
+    },
+    "candidates": [
+      {
+        "entityId": "Q380022",
+        "label": "Grupo Arcor",
+        "description": "multinacional alimentaria de Argentina",
+        "score": 13,
+        "files": [
+          "Grupo arcor logo.svg"
+        ]
+      },
+      {
+        "entityId": "Q637786",
+        "label": "Arcor",
+        "description": "former name of the fixed phone line and Internet business of Vodafone D2 GmbH, a German subsidiary of telecommunications company Vodafone",
+        "score": 10,
+        "files": [
+          "Arcor-Logo.svg"
+        ]
+      },
+      {
+        "entityId": "Q48839221",
+        "label": "ARCore",
+        "description": "software development kit for building augmented reality applications",
+        "score": 0,
+        "files": [
+          "Ar core.svg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coto",
+    "name": "Coto",
+    "category": "supermercados",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Coto&language=en&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "havanna",
+    "name": "Havanna",
+    "category": "alimentos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Havanna&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "la-serenisima",
+    "name": "La Serenísima",
+    "category": "lácteos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=La+Seren%C3%ADsima&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "quilmes",
+    "name": "Quilmes",
+    "category": "bebidas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Quilmes&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "aerolineas-argentinas",
+    "name": "Aerolíneas Argentinas",
+    "category": "aerolíneas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Aerol%C3%ADneas+Argentinas&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "banco-galicia",
+    "name": "Banco Galicia",
+    "category": "bancos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Banco+Galicia&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "mostaza",
+    "name": "Mostaza",
+    "category": "gastronomía",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Mostaza&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "manaos",
+    "name": "Manaos",
+    "category": "bebidas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Manaos&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "fravega",
+    "name": "Frávega",
+    "category": "electrodomésticos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Fr%C3%A1vega&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "personal",
+    "name": "Personal",
+    "category": "telecomunicaciones",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Personal&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "mercado-pago",
+    "name": "Mercado Pago",
+    "category": "fintech",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Mercado+Pago&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "clarin",
+    "name": "Clarín",
+    "category": "medios",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Clar%C3%ADn&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "banco-nacion",
+    "name": "Banco Nación",
+    "category": "bancos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Banco+Naci%C3%B3n&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "banco-macro",
+    "name": "Banco Macro",
+    "category": "bancos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Banco+Macro&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "naranja-x",
+    "name": "Naranja X",
+    "category": "fintech",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Naranja+X&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "flow",
+    "name": "Flow",
+    "category": "entretenimiento",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Flow&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "globant",
+    "name": "Globant",
+    "category": "tecnología",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Globant&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "despegar",
+    "name": "Despegar",
+    "category": "turismo",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Despegar&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "uala",
+    "name": "Ualá",
+    "category": "fintech",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ual%C3%A1&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "bon-o-bon",
+    "name": "Bon o Bon",
+    "category": "golosinas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Bon+o+Bon&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "mantecol",
+    "name": "Mantecol",
+    "category": "golosinas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Mantecol&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "cachafaz",
+    "name": "Cachafaz",
+    "category": "alimentos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Cachafaz&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "guaymallen",
+    "name": "Guaymallén",
+    "category": "alimentos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Guaymall%C3%A9n&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "jorgito",
+    "name": "Jorgito",
+    "category": "alimentos",
+    "selected": {
+      "entityId": "Q4982185",
+      "label": "bobbaloo",
+      "description": "marca de goma de mascar",
+      "score": 10,
+      "files": [
+        "Bubbaloo logo.svg"
+      ]
+    },
+    "candidates": [
+      {
+        "entityId": "Q4982185",
+        "label": "bobbaloo",
+        "description": "marca de goma de mascar",
+        "score": 10,
+        "files": [
+          "Bubbaloo logo.svg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "freddo",
+    "name": "Freddo",
+    "category": "heladerías",
+    "selected": {
+      "entityId": "Q28823999",
+      "label": "Freddo Helados",
+      "description": "heladería de Argentina",
+      "score": 13,
+      "files": [
+        "Logo-freddo.jpg"
+      ]
+    },
+    "candidates": [
+      {
+        "entityId": "Q28823999",
+        "label": "Freddo Helados",
+        "description": "heladería de Argentina",
+        "score": 13,
+        "files": [
+          "Logo-freddo.jpg"
+        ]
+      },
+      {
+        "entityId": "Q5496835",
+        "label": "Freddo",
+        "description": "Chocolate bar brand of Cadbury",
+        "score": 10,
+        "files": [
+          "Cadbury freddo logo.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grido",
+    "name": "Grido",
+    "category": "heladerías",
+    "selected": {
+      "entityId": "Q5885724",
+      "label": "Grido Helado",
+      "description": "cadena de heladerías argentina",
+      "score": 19,
+      "files": [
+        "Grido logo21.png",
+        "Grido logo.svg"
+      ]
+    },
+    "candidates": [
+      {
+        "entityId": "Q5885724",
+        "label": "Grido Helado",
+        "description": "cadena de heladerías argentina",
+        "score": 19,
+        "files": [
+          "Grido logo21.png",
+          "Grido logo.svg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cafe-martinez",
+    "name": "Café Martínez",
+    "category": "cafeterías",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Caf%C3%A9+Mart%C3%ADnez&language=en&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "bagley",
+    "name": "Bagley",
+    "category": "galletitas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Bagley&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "terrabusi",
+    "name": "Terrabusi",
+    "category": "galletitas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Terrabusi&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "chocolinas",
+    "name": "Chocolinas",
+    "category": "galletitas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Chocolinas&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "tita",
+    "name": "Tita",
+    "category": "golosinas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tita&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "rhodesia",
+    "name": "Rhodesia",
+    "category": "golosinas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Rhodesia&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "aguila",
+    "name": "Águila",
+    "category": "chocolates",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=%C3%81guila&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "cofler",
+    "name": "Cofler",
+    "category": "chocolates",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Cofler&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "mogul",
+    "name": "Mogul",
+    "category": "golosinas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Mogul&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "rocklets",
+    "name": "Rocklets",
+    "category": "golosinas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Rocklets&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "palitos-de-la-selva",
+    "name": "Palitos de la Selva",
+    "category": "golosinas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Palitos+de+la+Selva&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "flynn-paff",
+    "name": "Flynn Paff",
+    "category": "golosinas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Flynn+Paff&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "felfort",
+    "name": "Felfort",
+    "category": "chocolates",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Felfort&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "don-satur",
+    "name": "Don Satur",
+    "category": "galletitas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Don+Satur&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "vauquita",
+    "name": "Vauquita",
+    "category": "golosinas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Vauquita&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "fantoche",
+    "name": "Fantoche",
+    "category": "alimentos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Fantoche&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "matarazzo",
+    "name": "Matarazzo",
+    "category": "pastas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Matarazzo&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "gallo",
+    "name": "Gallo",
+    "category": "alimentos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Gallo&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "cocinero",
+    "name": "Cocinero",
+    "category": "aceites",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Cocinero&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "la-campagnola",
+    "name": "La Campagnola",
+    "category": "conservas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=La+Campagnola&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "la-saltena",
+    "name": "La Salteña",
+    "category": "pastas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=La+Salte%C3%B1a&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "exquisita",
+    "name": "Exquisita",
+    "category": "alimentos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Exquisita&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "granja-del-sol",
+    "name": "Granja del Sol",
+    "category": "congelados",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Granja+del+Sol&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "cruz-de-malta",
+    "name": "Cruz de Malta",
+    "category": "yerba mate",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Cruz+de+Malta&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "nobleza-gaucha",
+    "name": "Nobleza Gaucha",
+    "category": "yerba mate",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Nobleza+Gaucha&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "taragui",
+    "name": "Taragüi",
+    "category": "yerba mate",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tarag%C3%BCi&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "amanda",
+    "name": "Amanda",
+    "category": "yerba mate",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Amanda&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "rosamonte",
+    "name": "Rosamonte",
+    "category": "yerba mate",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Rosamonte&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "playadito",
+    "name": "Playadito",
+    "category": "yerba mate",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Playadito&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "cbse",
+    "name": "CBSé",
+    "category": "yerba mate",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=CBS%C3%A9&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "la-virginia",
+    "name": "La Virginia",
+    "category": "infusiones",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=La+Virginia&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "sancor",
+    "name": "SanCor",
+    "category": "lácteos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=SanCor&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "ilolay",
+    "name": "Ilolay",
+    "category": "lácteos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ilolay&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "milkaut",
+    "name": "Milkaut",
+    "category": "lácteos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Milkaut&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "tregar",
+    "name": "Tregar",
+    "category": "lácteos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tregar&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "veronica",
+    "name": "Verónica",
+    "category": "lácteos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ver%C3%B3nica&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "paladini",
+    "name": "Paladini",
+    "category": "fiambres",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Paladini&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "paty",
+    "name": "Paty",
+    "category": "alimentos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Paty&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "marolio",
+    "name": "Marolio",
+    "category": "alimentos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Marolio&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "morixe",
+    "name": "Morixe",
+    "category": "harinas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Morixe&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "9-de-oro",
+    "name": "9 de Oro",
+    "category": "galletitas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=9+de+Oro&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "canuelas",
+    "name": "Cañuelas",
+    "category": "alimentos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ca%C3%B1uelas&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "pureza",
+    "name": "Pureza",
+    "category": "harinas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Pureza&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "dos-anclas",
+    "name": "Dos Anclas",
+    "category": "alimentos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Dos+Anclas&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "noel",
+    "name": "Noel",
+    "category": "alimentos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Noel&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "capitan-del-espacio",
+    "name": "Capitán del Espacio",
+    "category": "alimentos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Capit%C3%A1n+del+Espacio&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "cunnington",
+    "name": "Cunnington",
+    "category": "bebidas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Cunnington&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "pritty",
+    "name": "Pritty",
+    "category": "bebidas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Pritty&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "secco",
+    "name": "Secco",
+    "category": "bebidas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Secco&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "baggio",
+    "name": "Baggio",
+    "category": "bebidas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Baggio&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "citric",
+    "name": "Citric",
+    "category": "bebidas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Citric&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "villavicencio",
+    "name": "Villavicencio",
+    "category": "agua",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Villavicencio&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "villa-del-sur",
+    "name": "Villa del Sur",
+    "category": "agua",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Villa+del+Sur&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "ivess",
+    "name": "Ivess",
+    "category": "agua",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ivess&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "terma",
+    "name": "Terma",
+    "category": "bebidas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Terma&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "hesperidina",
+    "name": "Hesperidina",
+    "category": "bebidas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Hesperidina&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "cepita",
+    "name": "Cepita",
+    "category": "bebidas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Cepita&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "andes-origen",
+    "name": "Andes Origen",
+    "category": "cervezas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Andes+Origen&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "imperial",
+    "name": "Imperial",
+    "category": "cervezas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Imperial&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "isenbeck",
+    "name": "Isenbeck",
+    "category": "cervezas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Isenbeck&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "patagonia",
+    "name": "Patagonia",
+    "category": "cervezas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Patagonia&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "musimundo",
+    "name": "Musimundo",
+    "category": "electrodomésticos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Musimundo&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "megatone",
+    "name": "Megatone",
+    "category": "electrodomésticos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Megatone&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "grimoldi",
+    "name": "Grimoldi",
+    "category": "calzado",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Grimoldi&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "sarkany",
+    "name": "Sarkany",
+    "category": "calzado",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Sarkany&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "prune",
+    "name": "Prüne",
+    "category": "moda",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Pr%C3%BCne&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "rapsodia",
+    "name": "Rapsodia",
+    "category": "moda",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Rapsodia&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "kosiuko",
+    "name": "Kosiuko",
+    "category": "moda",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Kosiuko&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "jazmin-chebar",
+    "name": "Jazmín Chebar",
+    "category": "moda",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Jazm%C3%ADn+Chebar&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "mimo-co",
+    "name": "Mimo & Co",
+    "category": "moda infantil",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Mimo+%26+Co&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "cheeky",
+    "name": "Cheeky",
+    "category": "moda infantil",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Cheeky&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "47-street",
+    "name": "47 Street",
+    "category": "moda",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=47+Street&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "cardon",
+    "name": "Cardón",
+    "category": "moda",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Card%C3%B3n&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "kevingston",
+    "name": "Kevingston",
+    "category": "moda",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Kevingston&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "la-martina",
+    "name": "La Martina",
+    "category": "moda",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=La+Martina&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "topper",
+    "name": "Topper",
+    "category": "indumentaria deportiva",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Topper&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "la-nacion",
+    "name": "La Nación",
+    "category": "medios",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=La+Naci%C3%B3n&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "tn",
+    "name": "TN",
+    "category": "medios",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=TN&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "tyc-sports",
+    "name": "TyC Sports",
+    "category": "medios deportivos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=TyC+Sports&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "ole",
+    "name": "Olé",
+    "category": "medios deportivos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ol%C3%A9&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "telefe",
+    "name": "Telefe",
+    "category": "televisión",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Telefe&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "el-trece",
+    "name": "El Trece",
+    "category": "televisión",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=El+Trece&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "c5n",
+    "name": "C5N",
+    "category": "medios",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=C5N&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "cronica",
+    "name": "Crónica",
+    "category": "medios",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Cr%C3%B3nica&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "pagina-12",
+    "name": "Página/12",
+    "category": "medios",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=P%C3%A1gina%2F12&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "flybondi",
+    "name": "Flybondi",
+    "category": "aerolíneas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Flybondi&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "plusmar",
+    "name": "Plusmar",
+    "category": "transporte",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Plusmar&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "flecha-bus",
+    "name": "Flecha Bus",
+    "category": "transporte",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Flecha+Bus&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "chevallier",
+    "name": "Chevallier",
+    "category": "transporte",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Chevallier&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "via-bariloche",
+    "name": "Vía Bariloche",
+    "category": "transporte",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=V%C3%ADa+Bariloche&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "correo-argentino",
+    "name": "Correo Argentino",
+    "category": "logística",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Correo+Argentino&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "banco-provincia",
+    "name": "Banco Provincia",
+    "category": "bancos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Banco+Provincia&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "banco-ciudad",
+    "name": "Banco Ciudad",
+    "category": "bancos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Banco+Ciudad&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "supervielle",
+    "name": "Supervielle",
+    "category": "bancos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Supervielle&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "credicoop",
+    "name": "Credicoop",
+    "category": "bancos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Credicoop&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "banco-hipotecario",
+    "name": "Banco Hipotecario",
+    "category": "bancos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Banco+Hipotecario&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "brubank",
+    "name": "Brubank",
+    "category": "fintech",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Brubank&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "modo",
+    "name": "MODO",
+    "category": "fintech",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=MODO&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "lemon-cash",
+    "name": "Lemon Cash",
+    "category": "fintech",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Lemon+Cash&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "ripio",
+    "name": "Ripio",
+    "category": "criptomonedas",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ripio&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "tiendanube",
+    "name": "Tiendanube",
+    "category": "comercio electrónico",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tiendanube&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "arsat",
+    "name": "ARSAT",
+    "category": "telecomunicaciones",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=ARSAT&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "osde",
+    "name": "OSDE",
+    "category": "salud",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=OSDE&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "swiss-medical",
+    "name": "Swiss Medical",
+    "category": "salud",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Swiss+Medical&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "sancor-seguros",
+    "name": "Sancor Seguros",
+    "category": "seguros",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Sancor+Seguros&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "galeno",
+    "name": "Galeno",
+    "category": "salud",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Galeno&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "bgh",
+    "name": "BGH",
+    "category": "electrodomésticos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=BGH&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "liliana",
+    "name": "Liliana",
+    "category": "electrodomésticos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Liliana&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "drean",
+    "name": "Drean",
+    "category": "electrodomésticos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Drean&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "longvie",
+    "name": "Longvie",
+    "category": "electrodomésticos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Longvie&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "tromen",
+    "name": "Tromen",
+    "category": "hogar",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Tromen&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "essen",
+    "name": "Essen",
+    "category": "hogar",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Essen&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "ferrum",
+    "name": "Ferrum",
+    "category": "construcción",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Ferrum&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "fv",
+    "name": "FV",
+    "category": "construcción",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=FV&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "sinteplast",
+    "name": "Sinteplast",
+    "category": "construcción",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Sinteplast&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "loma-negra",
+    "name": "Loma Negra",
+    "category": "construcción",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Loma+Negra&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "zanella",
+    "name": "Zanella",
+    "category": "motos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Zanella&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "motomel",
+    "name": "Motomel",
+    "category": "motos",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too Many Requests: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Motomel&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "roemmers",
+    "name": "Roemmers",
+    "category": "farmacéutica",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Roemmers&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "bago",
+    "name": "Bagó",
+    "category": "farmacéutica",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Bag%C3%B3&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  },
+  {
+    "id": "dermaglos",
+    "name": "Dermaglós",
+    "category": "cuidado personal",
+    "selected": null,
+    "candidates": [],
+    "error": "429 Too many requests (f061ab2): https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Dermagl%C3%B3s&language=es&uselang=es&type=item&limit=10&format=json&origin=*"
+  }
+]

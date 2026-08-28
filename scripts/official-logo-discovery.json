@@ -1,0 +1,2658 @@
+[
+  {
+    "id": "uala",
+    "site": "https://www.uala.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.uala.com.ar/_next/static/media/LogoOpenGraph.ac4c4af1.png",
+        "score": 16,
+        "snippet": "<meta property=\"og:image\" content=\"/_next/static/media/LogoOpenGraph.ac4c4af1.png\" data-next-head=\"\"/>"
+      }
+    ]
+  },
+  {
+    "id": "cafe-martinez",
+    "site": "https://cafemartinez.com/",
+    "status": null,
+    "candidates": [],
+    "error": "fetch failed"
+  },
+  {
+    "id": "rosamonte",
+    "site": "https://rosamonte.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/01/LOGO-2-COLORES-Converted.png",
+        "score": 16,
+        "snippet": "<img fetchpriority=\"high\" width=\"2362\" height=\"797\" src=\"https://rosamonte.com.ar/wp-content/uploads/2024/01/LOGO-2-COLORES-Converted.png\" class=\"attachment-full size-full wp-image-6\" alt=\"\" srcset=\"https://rosamonte.com.ar/wp-content/uploads/2024/01/LOGO-2-COLORES-Converted.png 2362w, https://rosam"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/01/LOGO-2-COLORES-Converted-1024x346.png",
+        "score": 16,
+        "snippet": "<img width=\"800\" height=\"270\" src=\"https://rosamonte.com.ar/wp-content/uploads/2024/01/LOGO-2-COLORES-Converted-1024x346.png\" class=\"attachment-large size-large wp-image-6\" alt=\"\" srcset=\"https://rosamonte.com.ar/wp-content/uploads/2024/01/LOGO-2-COLORES-Converted-1024x346.png 1024w, https://rosamon"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/02/cropped-Screenshot-2024-02-24-131338-32x32.png",
+        "score": 6,
+        "snippet": "<link rel=\"icon\" href=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/cropped-Screenshot-2024-02-24-131338-32x32.png\" sizes=\"32x32\" />"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/02/cropped-Screenshot-2024-02-24-131338-192x192.png",
+        "score": 6,
+        "snippet": "<link rel=\"icon\" href=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/cropped-Screenshot-2024-02-24-131338-192x192.png\" sizes=\"192x192\" />"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/02/cropped-Screenshot-2024-02-24-131338-180x180.png",
+        "score": 6,
+        "snippet": "<link rel=\"apple-touch-icon\" href=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/cropped-Screenshot-2024-02-24-131338-180x180.png\" />"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/02/cropped-Screenshot-2024-02-24-131338-270x270.png",
+        "score": 6,
+        "snippet": "<meta name=\"msapplication-TileImage\" content=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/cropped-Screenshot-2024-02-24-131338-270x270.png\" />"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/02/imagen-65-05-1.jpg",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"800\" height=\"713\" src=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/imagen-65-05-1.jpg\" class=\"attachment-large size-large wp-image-2673\" alt=\"\" srcset=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/imagen-65-05-1.jpg 886w, https://rosamonte.com.ar/wp-conten"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/10/sliders-02-1024x613-4.jpg",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"380\" src=\"https://rosamonte.com.ar/wp-content/uploads/2024/10/sliders-02-1024x613-4.jpg\" class=\"attachment-full size-full wp-image-3858\" alt=\"\" srcset=\"https://rosamonte.com.ar/wp-content/uploads/2024/10/sliders-02-1024x613-4.jpg 1024w, https"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/02/teal_wpp-768x407-1.jpg",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"768\" height=\"407\" src=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/teal_wpp-768x407-1.jpg\" class=\"attachment-large size-large wp-image-213\" alt=\"\" srcset=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/teal_wpp-768x407-1.jpg 768w, https://rosa"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/02/asado_wpp-1680x891-1-1024x543.jpg",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"800\" height=\"424\" src=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/asado_wpp-1680x891-1-1024x543.jpg\" class=\"attachment-large size-large wp-image-210\" alt=\"\" srcset=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/asado_wpp-1680x891-1-1024x543."
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/02/yerbal_wpp-768x407-1.jpg",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"768\" height=\"407\" src=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/yerbal_wpp-768x407-1.jpg\" class=\"attachment-large size-large wp-image-212\" alt=\"\" srcset=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/yerbal_wpp-768x407-1.jpg 768w, https://"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/02/campo2_wpp-768x407-1.jpg",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"768\" height=\"407\" src=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/campo2_wpp-768x407-1.jpg\" class=\"attachment-large size-large wp-image-211\" alt=\"\" srcset=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/campo2_wpp-768x407-1.jpg 768w, https://"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/02/WEB_HOME-14.png",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"128\" height=\"127\" src=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/WEB_HOME-14.png\" class=\"attachment-large size-large wp-image-267\" alt=\"\" />"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/02/WEB_HOME-15.png",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"127\" height=\"127\" src=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/WEB_HOME-15.png\" class=\"attachment-large size-large wp-image-265\" alt=\"\" />"
+      },
+      {
+        "url": "https://rosamonte.com.ar/wp-content/uploads/2024/02/WEB_HOME-16.png",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"128\" height=\"127\" src=\"https://rosamonte.com.ar/wp-content/uploads/2024/02/WEB_HOME-16.png\" class=\"attachment-large size-large wp-image-268\" alt=\"\" />"
+      }
+    ]
+  },
+  {
+    "id": "ilolay",
+    "site": "https://www.instagram.com/ilolay/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp",
+        "score": 0,
+        "snippet": "<link data-default-icon=\"https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp\" rel=\"icon\" sizes=\"192x192\" href=\"https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp\" />"
+      },
+      {
+        "url": "https://static.cdninstagram.com/rsrc.php/yj/r/f01UdNyJjJj.webp",
+        "score": 0,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"https://static.cdninstagram.com/rsrc.php/yj/r/f01UdNyJjJj.webp\" />"
+      },
+      {
+        "url": "https://static.cdninstagram.com/rsrc.php/yL/r/mMvhX4currF.webp",
+        "score": 0,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"120x120\" href=\"https://static.cdninstagram.com/rsrc.php/yL/r/mMvhX4currF.webp\" />"
+      },
+      {
+        "url": "https://static.cdninstagram.com/rsrc.php/yY/r/5OCV_xUyQ5h.webp",
+        "score": 0,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"152x152\" href=\"https://static.cdninstagram.com/rsrc.php/yY/r/5OCV_xUyQ5h.webp\" />"
+      },
+      {
+        "url": "https://static.cdninstagram.com/rsrc.php/y9/r/MptwNl-B2pS.webp",
+        "score": 0,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"167x167\" href=\"https://static.cdninstagram.com/rsrc.php/y9/r/MptwNl-B2pS.webp\" />"
+      },
+      {
+        "url": "https://static.cdninstagram.com/rsrc.php/yw/r/icwX0xAk0pz.webp",
+        "score": 0,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"https://static.cdninstagram.com/rsrc.php/yw/r/icwX0xAk0pz.webp\" />"
+      },
+      {
+        "url": "https://scontent.cdninstagram.com/v/t51.2885-19/454071266_2555852664598165_7224295026621319928_n.jpg?stp=dst-jpg_s100x100_tt6&_nc_cat=105&ccb=7-5&_nc_sid=bf7eb4&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDAwLkMzIn0%3D&_nc_ohc=MXFl-34AzX8Q7kNvwEEMaaX&_nc_oc=AdrePU8Y54wG43OICUOeXyTBgb8xNznJLafZFrdjKFf1Myv2oTH3P80KsqTxowFkseQ&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7d689&oh=00_AQGiCO_2GCt6xTbgbnLIW9-uF1Os48t6gUrvkrUKeJ3oDQ&oe=6A8D86B9",
+        "score": 0,
+        "snippet": "<meta property=\"og:image\" content=\"https://scontent.cdninstagram.com/v/t51.2885-19/454071266_2555852664598165_7224295026621319928_n.jpg?stp=dst-jpg_s100x100_tt6&amp;_nc_cat=105&amp;ccb=7-5&amp;_nc_sid=bf7eb4&amp;efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDAwLkMzIn0%3D&amp;_nc_ohc=MXFl-34AzX8Q7"
+      }
+    ]
+  },
+  {
+    "id": "tregar",
+    "site": "https://www.tregar.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.tregar.com.ar/wp-content/uploads/2021/08/Logo-Tregar.png",
+        "score": 19,
+        "snippet": "<img width=\"150\" height=\"90\" src=\"https://www.tregar.com.ar/wp-content/uploads/2021/08/Logo-Tregar.png\" class=\"qodef-header-logo-image qodef--light\" alt=\"logo light\" />"
+      },
+      {
+        "url": "https://www.tregar.com.ar/wp-content/uploads/2022/03/Logo-Tregar-movil.png",
+        "score": 19,
+        "snippet": "<img width=\"174\" height=\"90\" src=\"https://www.tregar.com.ar/wp-content/uploads/2022/03/Logo-Tregar-movil.png\" class=\"qodef-header-logo-image qodef--main\" alt=\"logo main\" />"
+      },
+      {
+        "url": "https://tregar.com.ar/wp-content/uploads/2021/07/pie-logo.png",
+        "score": 16,
+        "snippet": "<img decoding=\"async\" src=\"https://tregar.com.ar/wp-content/uploads/2021/07/pie-logo.png\">"
+      },
+      {
+        "url": "https://www.tregar.com.ar/wp-content/plugins/revslider/sr6/assets/assets/dummy.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" src=\"//www.tregar.com.ar/wp-content/plugins/revslider/sr6/assets/assets/dummy.png\" alt=\"\" class=\"tp-rs-img rs-lazyload\" width=\"305\" height=\"305\" data-lazyload=\"//www.tregar.com.ar/wp-content/uploads/revslider/main-slider-2-1/main-img-61.png\" data-no-retina>"
+      },
+      {
+        "url": "https://tregar.com.ar/wp-content/themes/mildhill/assets/img/all-items.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" alt=\"All Items\" src=\"https://tregar.com.ar/wp-content/themes/mildhill/assets/img/all-items.png\">"
+      },
+      {
+        "url": "https://tregar.com.ar/wp-content/uploads/2021/08/item-leche-01-01.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"36\" height=\"36\" src=\"https://tregar.com.ar/wp-content/uploads/2021/08/item-leche-01-01.png\" class=\"attachment-thumbnail size-thumbnail\" alt=\"\" loading=\"lazy\">"
+      },
+      {
+        "url": "https://tregar.com.ar/wp-content/uploads/2021/08/item-quesos-02-01.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"36\" height=\"36\" src=\"https://tregar.com.ar/wp-content/uploads/2021/08/item-quesos-02-01.png\" class=\"attachment-thumbnail size-thumbnail\" alt=\"\" loading=\"lazy\">"
+      },
+      {
+        "url": "https://tregar.com.ar/wp-content/uploads/2021/08/item-yogures-03-01.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"36\" height=\"36\" src=\"https://tregar.com.ar/wp-content/uploads/2021/08/item-yogures-03-01.png\" class=\"attachment-thumbnail size-thumbnail\" alt=\"\" loading=\"lazy\">"
+      },
+      {
+        "url": "https://tregar.com.ar/wp-content/uploads/2021/08/item-untables-04-01.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"36\" height=\"36\" src=\"https://tregar.com.ar/wp-content/uploads/2021/08/item-untables-04-01.png\" class=\"attachment-thumbnail size-thumbnail\" alt=\"\" loading=\"lazy\">"
+      },
+      {
+        "url": "https://tregar.com.ar/wp-content/uploads/2021/08/item-cremas-05-01.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"36\" height=\"36\" src=\"https://tregar.com.ar/wp-content/uploads/2021/08/item-cremas-05-01.png\" class=\"attachment-thumbnail size-thumbnail\" alt=\"\" loading=\"lazy\">"
+      },
+      {
+        "url": "https://tregar.com.ar/wp-content/uploads/2021/08/item-acleche-06-01.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"36\" height=\"36\" src=\"https://tregar.com.ar/wp-content/uploads/2021/08/item-acleche-06-01.png\" class=\"attachment-thumbnail size-thumbnail\" alt=\"\" loading=\"lazy\">"
+      },
+      {
+        "url": "https://tregar.com.ar/wp-content/uploads/2021/08/item-ddeleche-07-01.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"36\" height=\"36\" src=\"https://tregar.com.ar/wp-content/uploads/2021/08/item-ddeleche-07-01.png\" class=\"attachment-thumbnail size-thumbnail\" alt=\"\" loading=\"lazy\">"
+      },
+      {
+        "url": "https://tregar.com.ar/wp-content/uploads/2021/08/item-ricotta-08-01.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"36\" height=\"36\" src=\"https://tregar.com.ar/wp-content/uploads/2021/08/item-ricotta-08-01.png\" class=\"attachment-thumbnail size-thumbnail\" alt=\"\" loading=\"lazy\">"
+      },
+      {
+        "url": "https://www.tregar.com.ar/wp-content/uploads/2021/09/icono-litros-procesados-140x140-1.png",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"140\" height=\"140\" src=\"https://www.tregar.com.ar/wp-content/uploads/2021/09/icono-litros-procesados-140x140-1.png\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://www.tregar.com.ar/wp-content/uploads/2021/09/icono-litros-procesados-140x140-1.png 1"
+      },
+      {
+        "url": "https://www.tregar.com.ar/wp-content/uploads/2021/09/icono-prod-elaborados-140x140-1.png",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"140\" height=\"140\" src=\"https://www.tregar.com.ar/wp-content/uploads/2021/09/icono-prod-elaborados-140x140-1.png\" class=\"attachment-full size-full\" alt=\"\" srcset=\"https://www.tregar.com.ar/wp-content/uploads/2021/09/icono-prod-elaborados-140x140-1.png 140w,"
+      }
+    ]
+  },
+  {
+    "id": "morixe",
+    "site": "https://morixe.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://morixe.com.ar/resources/img/logo_horizontal_morixe.svg",
+        "score": 16,
+        "snippet": "<img src=\"resources/img/logo_horizontal_morixe.svg\" alt=\"Morixe\" style=\"max-width: 174px;\">"
+      },
+      {
+        "url": "https://morixe.com.ar/resources/img/Logo-Magica.png",
+        "score": 16,
+        "snippet": "<img src=\"resources/img/Logo-Magica.png\" alt=\"Morixe Mágica\">"
+      },
+      {
+        "url": "https://morixe.com.ar/resources/img/logo-footer.png",
+        "score": 11,
+        "snippet": "<img src=\"resources/img/logo-footer.png\" loading=\"lazy\" alt=\"Logo Morixe\">"
+      },
+      {
+        "url": "https://morixe.com.ar/files/slider/thumbs/header-flia.png",
+        "score": 9,
+        "snippet": "<img src=\"https://morixe.com.ar/files/slider/thumbs/header-flia.png\" alt=\"\" data-text='<h3>"
+      },
+      {
+        "url": "https://morixe.com.ar/files/slider/thumbs/header-avena-2-1.jpg",
+        "score": 9,
+        "snippet": "<img src=\"https://morixe.com.ar/files/slider/thumbs/header-avena-2-1.jpg\" alt=\"\" data-text='<h3>"
+      },
+      {
+        "url": "https://morixe.com.ar/files/slider/thumbs/header-bizcochuelos-1.jpg",
+        "score": 9,
+        "snippet": "<img src=\"https://morixe.com.ar/files/slider/thumbs/header-bizcochuelos-1.jpg\" alt=\"\" data-text='<h3>"
+      },
+      {
+        "url": "http://morixe.com.ar/files/productos/categorias/thumbs/ph-2.jpg",
+        "score": 6,
+        "snippet": "<meta property=\"og:image\" content=\"http://morixe.com.ar/files/productos/categorias/thumbs/ph-2.jpg\"/>"
+      },
+      {
+        "url": "https://morixe.com.ar/resources/img/3puntos.png",
+        "score": 6,
+        "snippet": "<img src=\"resources/img/3puntos.png\" alt=\"\">"
+      },
+      {
+        "url": "https://morixe.com.ar/resources/img/botella_banner_home.png",
+        "score": 6,
+        "snippet": "<img src=\"resources/img/botella_banner_home.png\" alt=\"\" class=\"img-responsive\">"
+      },
+      {
+        "url": "https://morixe.com.ar/resources/img/3puntos-white.png",
+        "score": 6,
+        "snippet": "<img src=\"resources/img/3puntos-white.png\" alt=\"ver mas\">"
+      },
+      {
+        "url": "https://morixe.com.ar/files/productos/categorias/thumbs/aceite-9.jpg",
+        "score": 6,
+        "snippet": "<img src=\"https://morixe.com.ar/files/productos/categorias/thumbs/aceite-9.jpg\" alt=\"Aceites y Aderezos\">"
+      },
+      {
+        "url": "https://morixe.com.ar/files/productos/categorias/thumbs/aceite-2-3-2.jpg",
+        "score": 6,
+        "snippet": "<img src=\"https://morixe.com.ar/files/productos/categorias/thumbs/aceite-2-3-2.jpg\" alt=\"Aceites y Aderezos\">"
+      },
+      {
+        "url": "https://morixe.com.ar/files/productos/categorias/thumbs/aceitunas-7-copia.jpg",
+        "score": 6,
+        "snippet": "<img src=\"https://morixe.com.ar/files/productos/categorias/thumbs/aceitunas-7-copia.jpg\" alt=\"Aceitunas\">"
+      },
+      {
+        "url": "https://morixe.com.ar/files/productos/categorias/thumbs/aceitunas-2-2-2.jpg",
+        "score": 6,
+        "snippet": "<img src=\"https://morixe.com.ar/files/productos/categorias/thumbs/aceitunas-2-2-2.jpg\" alt=\"Aceitunas\">"
+      },
+      {
+        "url": "https://morixe.com.ar/files/productos/categorias/thumbs/avena-2.jpg",
+        "score": 6,
+        "snippet": "<img src=\"https://morixe.com.ar/files/productos/categorias/thumbs/avena-2.jpg\" alt=\"Avena\">"
+      }
+    ]
+  },
+  {
+    "id": "secco",
+    "site": "https://www.secco.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.secco.com.ar/images/logosecco.svg",
+        "score": 11,
+        "snippet": "<img id=\"secco-footer\" src=\"images/logosecco.svg\" alt=\"Logo Secco\" />"
+      }
+    ]
+  },
+  {
+    "id": "hesperidina",
+    "site": "https://hesperidina.com.ar/",
+    "status": null,
+    "candidates": [],
+    "error": "fetch failed"
+  },
+  {
+    "id": "musimundo",
+    "site": "https://www.musimundo.com/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.musimundo.com/M-roja-03.webp",
+        "score": 16,
+        "snippet": "<img src=\"/M-roja-03.webp\" alt=\"Musimundo Logo\" class=\"logo-img\">"
+      }
+    ]
+  },
+  {
+    "id": "grimoldi",
+    "site": "https://www.grimoldi.com/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://mmgrim2.azureedge.net/MediaFiles/Grimoldi/2026/6/12/11868074.png?_gl=1*13bvxik*_gcl_au*Mzg0OTI4MTE0LjE3NzY4ODY4NDMuMTg5NTQ5Mjk0NC4xNzc5ODk1ODQ3LjE3Nzk4OTU5NTQ.*_ga*MTE2NDkwNzQ5OS4xNzQ1MzI1NDM0*_ga_KDZXYM7788*czE3ODEyOTU0NjgkbzEyMSRnMSR0MTc4MTI5NjM0MiRqMjckbDAkaDE5MjcyMjY5MjE.*_ga_3FRXCSTGBK*czE3ODEyOTU0NjgkbzQwNSRnMSR0MTc4MTI5NjM0MiRqMjckbDAkaDEzMjAyOTA1MDQ.",
+        "score": 6,
+        "snippet": "<img alt=\"Banco Nación\" decoding=async height=32 loading=lazy src=\"https://mmgrim2.azureedge.net/MediaFiles/Grimoldi/2026/6/12/11868074.png?_gl=1*13bvxik*_gcl_au*Mzg0OTI4MTE0LjE3NzY4ODY4NDMuMTg5NTQ5Mjk0NC4xNzc5ODk1ODQ3LjE3Nzk4OTU5NTQ.*_ga*MTE2NDkwNzQ5OS4xNzQ1MzI1NDM0*_ga_KDZXYM7788*czE3ODEyOTU0Njgkb"
+      }
+    ]
+  },
+  {
+    "id": "sarkany",
+    "site": "https://sarkany.com/",
+    "status": 200,
+    "candidates": []
+  },
+  {
+    "id": "jazmin-chebar",
+    "site": "https://www.jazminchebar.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.jazminchebar.com.ar/media/wysiwyg/logos/stores/1/WAafag140826.jpg?_=e4244bf8d6942fca46c6634970ce31f81ef03f2c",
+        "score": 16,
+        "snippet": "<meta property=\"og:image\" content=\"https://www.jazminchebar.com.ar/media/wysiwyg/logos/stores/1/WAafag140826.jpg?_=e4244bf8d6942fca46c6634970ce31f81ef03f2c\" />"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/media/logo/stores/1/logo_negro.png",
+        "score": 16,
+        "snippet": "<img src=\"https://www.jazminchebar.com.ar/media/logo/stores/1/logo_negro.png\" alt=\"\" loading=\"lazy\" width=\"250\" height=\"64\" />"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/static/version1786636128/frontend/Jazminchebar/redesign_ar/es_AR/Jazminchebar_Base/images/wpp-new.png",
+        "score": 6,
+        "snippet": "<img src=\"https://www.jazminchebar.com.ar/static/version1786636128/frontend/Jazminchebar/redesign_ar/es_AR/Jazminchebar_Base/images/wpp-new.png\" alt=\"WhatsApp\">"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/static/version1786636128/frontend/Jazminchebar/redesign_ar/es_AR/Jazminchebar_Base/images/peggy-new.png",
+        "score": 6,
+        "snippet": "<img src=\"https://www.jazminchebar.com.ar/static/version1786636128/frontend/Jazminchebar/redesign_ar/es_AR/Jazminchebar_Base/images/peggy-new.png\" alt=\"PEGGY\">"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/static/version1786636128/frontend/Jazminchebar/redesign_ar/es_AR/Jazminchebar_Base/images/cta-chatea-con-nosotros.png",
+        "score": 6,
+        "snippet": "<img class=\"escribinos-cta-image\" src=\"https://www.jazminchebar.com.ar/static/version1786636128/frontend/Jazminchebar/redesign_ar/es_AR/Jazminchebar_Base/images/cta-chatea-con-nosotros.png\" alt=\"\" aria-hidden=\"true\">"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/media/catalog/category/Cat300NewinVER26.jpg",
+        "score": 6,
+        "snippet": "<img src=\"/media/catalog/category/Cat300NewinVER26.jpg\" alt=\"New In\" loading=\"lazy\" width=\"100\" height=\"100\">"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/media/catalog/category/Cat300Coleccio_nVER26.jpg",
+        "score": 6,
+        "snippet": "<img src=\"/media/catalog/category/Cat300Coleccio_nVER26.jpg\" alt=\"Colecci&oacute;n\" loading=\"lazy\" width=\"100\" height=\"100\">"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/media/catalog/category/300_Calzadofag260726.jpg",
+        "score": 6,
+        "snippet": "<img src=\"/media/catalog/category/300_Calzadofag260726.jpg\" alt=\"Calzado\" loading=\"lazy\" width=\"100\" height=\"100\">"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/media/catalog/category/300_Carterasfag260726.jpg",
+        "score": 6,
+        "snippet": "<img src=\"/media/catalog/category/300_Carterasfag260726.jpg\" alt=\"Carteras\" loading=\"lazy\" width=\"100\" height=\"100\">"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/media/catalog/category/300_Denimfag260726.jpg",
+        "score": 6,
+        "snippet": "<img src=\"/media/catalog/category/300_Denimfag260726.jpg\" alt=\"Denim\" loading=\"lazy\" width=\"100\" height=\"100\">"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/media/wysiwyg/BD2fag140826_1.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-hidden\" src=\"https://www.jazminchebar.com.ar/media/wysiwyg/BD2fag140826_1.jpg\" alt=\"\" title=\"\" width=\"2560\" height=\"1440\" loading=\"lazy\" data-element=\"desktop_image\" data-pb-style=\"KL7IO32\">"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/media/wysiwyg/BM2fag140826_1.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-only\" src=\"https://www.jazminchebar.com.ar/media/wysiwyg/BM2fag140826_1.jpg\" alt=\"\" title=\"\" width=\"1080\" height=\"1920\" loading=\"lazy\" data-element=\"mobile_image\" data-pb-style=\"M8R9063\">"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/media/wysiwyg/BD22fag170826.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-hidden\" src=\"https://www.jazminchebar.com.ar/media/wysiwyg/BD22fag170826.jpg\" alt=\"\" title=\"\" width=\"2560\" height=\"1440\" loading=\"lazy\" data-element=\"desktop_image\" data-pb-style=\"IQV3X0A\">"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/media/wysiwyg/BM2fag2170826.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-only\" src=\"https://www.jazminchebar.com.ar/media/wysiwyg/BM2fag2170826.jpg\" alt=\"\" title=\"\" width=\"1080\" height=\"1920\" loading=\"lazy\" data-element=\"mobile_image\" data-pb-style=\"RCFR1PA\">"
+      },
+      {
+        "url": "https://www.jazminchebar.com.ar/media/wysiwyg/BD_2.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-hidden\" src=\"https://www.jazminchebar.com.ar/media/wysiwyg/BD_2.jpg\" alt=\"\" title=\"\" loading=\"lazy\" data-element=\"desktop_image\" data-pb-style=\"RYLSNDX\">"
+      }
+    ]
+  },
+  {
+    "id": "el-trece",
+    "site": "https://www.eltrecetv.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.eltrecetv.com.ar/apple-touch-icon.png",
+        "score": 6,
+        "snippet": "<link rel=\"apple-touch-icon\" href=\"https://www.eltrecetv.com.ar/apple-touch-icon.png\"/>"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-146-e544555003661787270435794-1787271006.jpg?auth=7ac3ac7bfd7f794561d0ee5119971ad342ef8b112a8323864388d30a041f5e3b&width=767&height=431&smart=true",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" fetchPriority=\"low\" data-testid=\"loading-testid\" class=\"image image_placeholder\" alt=\"El Puma Rodríguez quedó impactado con una historia de Lizard\" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-146-e544555003661787270435794-1787271006.jpg?auth=7a"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-146-1c64bc0ed5a31787269500849-1787271747.jpg?auth=c8e147a39b2d25dd2cc0ea95631a002f2c4300438fa2226c989575949dfc1fd4&width=350&height=196&smart=true",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" fetchPriority=\"low\" data-testid=\"loading-testid\" class=\"image image_placeholder\" alt=\"Una nueva vacuna sería efectiva contra el cáncer de piel \" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-146-1c64bc0ed5a31787269500849-1787271747.jpg?auth=c8e14"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-146-06a746896ecd1787268912847-1787270479.jpg?auth=dd831881973537b452392644daccfe069620e6c727b163ca3dfd29a3159bae2f&width=350&height=196&smart=true",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" fetchPriority=\"low\" data-testid=\"loading-testid\" class=\"image image_placeholder\" alt=\"Horror en Santa Fe: un vecino lo había alertado, pero ya era tarde\" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-146-06a746896ecd1787268912847-1787270479.jpg?a"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%253A%252F%252Fcloudfront-us-east-1.images.arcpublishing.com%252Fartear%252FANMAVUMPENDUXBGYK5YBYIXEBA.jpg?auth=ca6d754a4e927471986bd9929685e3ebeeaafb421b33968a6f410f3836a070db&width=767&height=431&smart=true",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" fetchPriority=\"low\" data-testid=\"loading-testid\" class=\"image image_placeholder\" alt=\"\" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%253A%252F%252Fcloudfront-us-east-1.images.arcpublishing.com%252Fartear%252FANMAVUMPENDUXBGYK5YBYIXEBA.jpg?auth=ca6d754a4e927471986bd9929685e3"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%253A%252F%252Fthumbs.vodgc.net%252F2-146-38d0523eb2451786740397790-1786741161.jpg?auth=132ce8a6b6aa2c9bf787d4028dcb0457d1238ed2e5916b5d1a27ac9a9b697887&width=767&height=431&smart=true",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" fetchPriority=\"low\" data-testid=\"loading-testid\" class=\"image image_placeholder\" alt=\"\" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%253A%252F%252Fthumbs.vodgc.net%252F2-146-38d0523eb2451786740397790-1786741161.jpg?auth=132ce8a6b6aa2c9bf787d4028dcb0457d1238ed2e5916b5d1a27ac"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%253A%252F%252Fthumbs.vodgc.net%252F2-146-ad45bebf3cc41786113679398-1786114168.jpg?auth=aa47a2f38223bcf589ee97a14b5c0c941bc43ff63ac86dd5d54a2afe0d6ab734&width=767&height=431&smart=true",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" fetchPriority=\"low\" data-testid=\"loading-testid\" class=\"image image_placeholder\" alt=\"\" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%253A%252F%252Fthumbs.vodgc.net%252F2-146-ad45bebf3cc41786113679398-1786114168.jpg?auth=aa47a2f38223bcf589ee97a14b5c0c941bc43ff63ac86dd5d54a2a"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/pf/resources/images/eltrece/channels.svg?d=713&mxId=00000000",
+        "score": 6,
+        "snippet": "<img alt=\"¿Querés enterarte de todo lo que pasa desde tu teléfono?\" class=\"shortcuts-image center\" src=\"/pf/resources/images/eltrece/channels.svg?d=713&amp;mxId=00000000\" loading=\"lazy\"/>"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-14746-10a2ad9d41e21785950843721_720P.jpg?auth=005708658695dc15b3dd9ee542aa34ff6dcada1a4858bed0cd8ba90aeeb91e7d&width=314&height=558&smart=true",
+        "score": 6,
+        "snippet": "<img class=\"shortsList__image\" alt=\"¡Entraron todas las manos! Rada cobró de lo lindo con La Tigresa Acuña en Otro día perdido\" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-14746-10a2ad9d41e21785950843721_720P.jpg?auth=005708658695dc15b3dd9ee542aa34ff6dcada1a4858be"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-14746-807a385a45ee1785949678094_1080P.jpg?auth=9236ea6f896943820f0ad90d19cdd9686e74bc3069b3b31ff7bf0040f0e01855&width=314&height=558&smart=true",
+        "score": 6,
+        "snippet": "<img class=\"shortsList__image\" alt=\"“¿Ganás bien?” 😨 El Polaco venía tranquilo y el misil de Mirtha lo agarró con la guardia baja\" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-14746-807a385a45ee1785949678094_1080P.jpg?auth=9236ea6f896943820f0ad90d19cdd9686e74bc306"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-14746-985bfe7e03ba1785785695640_720P.jpg?auth=3095a2a37d483c852255bd73572b53bc7311e463dff8e743fd54f44ad9d2861a&width=314&height=558&smart=true",
+        "score": 6,
+        "snippet": "<img class=\"shortsList__image\" alt=\"“NEGADORA SERIAL”: Moria se cruzó fuerte con Fernanda Callejón por el curso de Wanda Nara 💥💥\" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-14746-985bfe7e03ba1785785695640_720P.jpg?auth=3095a2a37d483c852255bd73572b53bc7311e463df"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-14746-7ed381d15d231785784891627_1080P.jpg?auth=cd00cae8eeb0321c7de8c723e870f18a7ebb237202bb4eb86020e1fc8a152cbc&width=314&height=558&smart=true",
+        "score": 6,
+        "snippet": "<img class=\"shortsList__image\" alt=\"“¿ME ESTÁS HACIENDO UNA ESCENA EN SERIO?”: Pergolini quedó pasmado por el reclamo de la CM de #ODP\" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-14746-7ed381d15d231785784891627_1080P.jpg?auth=cd00cae8eeb0321c7de8c723e870f18a7ebb2"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-14746-ddd90ab1ea0e1785784469468_1080P.jpg?auth=d35012f7be35d2628f29ca64bce1ccaad27b4e87f7ec6b93402dae5ac923e7dc&width=314&height=558&smart=true",
+        "score": 6,
+        "snippet": "<img class=\"shortsList__image\" alt=\"“HACE TIEMPO QUE HAS PERDIDO ESO”: Jimena Barón picantísima con Levinton que no contuvo las risas\" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-14746-ddd90ab1ea0e1785784469468_1080P.jpg?auth=d35012f7be35d2628f29ca64bce1ccaad27b4e"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%253A%252F%252Fcloudfront-us-east-1.images.arcpublishing.com%252Fartear%252FTYDYWZ4HONHTHOB436JONTK4SA.jpg?auth=87306332f756ff0b91b0c74e1262a24ccd96fc7d2bc9a9b01ac4c2bd1c6d8ddf&width=314&height=558&smart=true",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" fetchPriority=\"low\" data-testid=\"loading-testid\" class=\"image image_placeholder\" alt=\"Por Santiago del Azar\" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%253A%252F%252Fcloudfront-us-east-1.images.arcpublishing.com%252Fartear%252FTYDYWZ4HONHTHOB436JONTK4SA.jpg?auth=87306332f"
+      },
+      {
+        "url": "https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-146-5a6e6f0b68881787265804006-1787266998.jpg?auth=de042d1e827662375e893142eef63b48dcfa1cc8a87a29fdc67ffc42f1eef244&width=767&height=431&smart=true",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" fetchPriority=\"low\" data-testid=\"loading-testid\" class=\"image image_placeholder\" alt=\"Darío Barassi se enojó con un participante por piropear a Luli frente a su esposa\" src=\"https://www.eltrecetv.com.ar/resizer/v2/https%3A%2F%2Fthumbs.vodgc.net%2F2-146-5a6e6f0b68881787265804006-1"
+      }
+    ]
+  },
+  {
+    "id": "cachafaz",
+    "site": "https://www.cachafaz.com/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/039989ce-1cb4-41bb-99e4-ca57441cb5d2/Logo-header-1024x765.png?format=1500w",
+        "score": 19,
+        "snippet": "<img elementtiming=\"nbf-header-logo-desktop\" src=\"//images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/039989ce-1cb4-41bb-99e4-ca57441cb5d2/Logo-header-1024x765.png?format=1500w\" alt=\"Cachafaz\" style=\"display:block\" fetchpriority=\"high\" loading=\"eager\" decoding=\"async\" data-loader=\"raw\">"
+      },
+      {
+        "url": "http://static1.squarespace.com/static/63c6e62bfaea1b0f52b6400e/t/63c6e8af6564160aac646223/1673980079789/Logo-header-1024x765.png?format=1500w",
+        "score": 13,
+        "snippet": "<meta name=\"twitter:image\" content=\"http://static1.squarespace.com/static/63c6e62bfaea1b0f52b6400e/t/63c6e8af6564160aac646223/1673980079789/Logo-header-1024x765.png?format=1500w\"/>"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/42dadfd9-5f5d-4cb9-a473-f5e8ba4715e0/Slider-Conitos-1920px.jpg",
+        "score": 0,
+        "snippet": "<img data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/42dadfd9-5f5d-4cb9-a473-f5e8ba4715e0/Slider-Conitos-1920px.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/42dadfd9-5f5d-4cb9-a473-f5e8ba4715e0/Slider-Conitos-1920px.jpg\" dat"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/47113133-7692-4f4d-a5da-b54e21c74b2a/Slider-Choco-Almendras-Enteras-1920px.jpg",
+        "score": 0,
+        "snippet": "<img data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/47113133-7692-4f4d-a5da-b54e21c74b2a/Slider-Choco-Almendras-Enteras-1920px.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/47113133-7692-4f4d-a5da-b54e21c74b2a/Slider-Choco-A"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/7828bfad-61e6-4fdf-b39a-05e8b4cc1d4d/Slider-Galletas-chips-1920px.jpg",
+        "score": 0,
+        "snippet": "<img data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/7828bfad-61e6-4fdf-b39a-05e8b4cc1d4d/Slider-Galletas-chips-1920px.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/7828bfad-61e6-4fdf-b39a-05e8b4cc1d4d/Slider-Galletas-chips-1"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/1151caba-0a33-40c7-a460-594e013e55a4/Slider-Maicena-1920px.jpg",
+        "score": 0,
+        "snippet": "<img data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/1151caba-0a33-40c7-a460-594e013e55a4/Slider-Maicena-1920px.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/1151caba-0a33-40c7-a460-594e013e55a4/Slider-Maicena-1920px.jpg\" dat"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/d1a7abff-c342-4158-9a7e-a07a816da330/Slider-Alfajor72-1920px.jpg",
+        "score": 0,
+        "snippet": "<img data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/d1a7abff-c342-4158-9a7e-a07a816da330/Slider-Alfajor72-1920px.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/d1a7abff-c342-4158-9a7e-a07a816da330/Slider-Alfajor72-1920px.jpg\""
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/6b0b242b-b548-4af9-9640-8cc208440c96/Slider-Semi-Avellanas-Enteras-1920px.jpg",
+        "score": 0,
+        "snippet": "<img data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/6b0b242b-b548-4af9-9640-8cc208440c96/Slider-Semi-Avellanas-Enteras-1920px.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/6b0b242b-b548-4af9-9640-8cc208440c96/Slider-Semi-Ave"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/80cccf75-8ede-4bbc-8241-f707bd767149/Slider-Alfajor-Negro-1920px.jpg",
+        "score": 0,
+        "snippet": "<img data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/80cccf75-8ede-4bbc-8241-f707bd767149/Slider-Alfajor-Negro-1920px.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/80cccf75-8ede-4bbc-8241-f707bd767149/Slider-Alfajor-Negro-192"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/4bb81793-6de8-430a-9c0e-836c6dd713c4/Slider-Galletas-Avena-Miel-1920px.jpg",
+        "score": 0,
+        "snippet": "<img data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/4bb81793-6de8-430a-9c0e-836c6dd713c4/Slider-Galletas-Avena-Miel-1920px.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/4bb81793-6de8-430a-9c0e-836c6dd713c4/Slider-Galletas-Av"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/f09cee90-300e-4705-a941-342900b45526/Slider-Choco-Blanco-1920px-B.jpg",
+        "score": 0,
+        "snippet": "<img data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/f09cee90-300e-4705-a941-342900b45526/Slider-Choco-Blanco-1920px-B.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/f09cee90-300e-4705-a941-342900b45526/Slider-Choco-Blanco-192"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/98ad633d-57a8-43d8-98c6-4d643a462bd6/Slider-Galletas-granola-1920px.jpg",
+        "score": 0,
+        "snippet": "<img data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/98ad633d-57a8-43d8-98c6-4d643a462bd6/Slider-Galletas-granola-1920px.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/98ad633d-57a8-43d8-98c6-4d643a462bd6/Slider-Galletas-grano"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/eebdaeb3-a0bf-487c-846a-59e6a2c1a3df/Productos-Alfajores-1400px.jpg",
+        "score": 0,
+        "snippet": "<img data-stretch=\"true\" data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/eebdaeb3-a0bf-487c-846a-59e6a2c1a3df/Productos-Alfajores-1400px.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/eebdaeb3-a0bf-487c-846a-59e6a2c1a3df/Produ"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/8d28cdcb-453f-46f5-b188-c1703a65380b/Productos-Chocolates-1400px.jpg",
+        "score": 0,
+        "snippet": "<img data-stretch=\"true\" data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/8d28cdcb-453f-46f5-b188-c1703a65380b/Productos-Chocolates-1400px.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/8d28cdcb-453f-46f5-b188-c1703a65380b/Prod"
+      },
+      {
+        "url": "https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/20755d5f-c970-4ec2-9795-9d61bb44a79c/Productos-Galletas-2-1400px.jpg",
+        "score": 0,
+        "snippet": "<img data-stretch=\"true\" data-src=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/20755d5f-c970-4ec2-9795-9d61bb44a79c/Productos-Galletas-2-1400px.jpg\" data-image=\"https://images.squarespace-cdn.com/content/v1/63c6e62bfaea1b0f52b6400e/20755d5f-c970-4ec2-9795-9d61bb44a79c/Prod"
+      }
+    ]
+  },
+  {
+    "id": "jorgito",
+    "site": "https://www.alfajores-jorgito.com/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.alfajores-jorgito.com/assets/img/jorgito_logo_header.svg",
+        "score": 19,
+        "snippet": "<img src=\"/assets/img/jorgito_logo_header.svg\" alt=\"Alfajores Jorgito\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/assets/img/social_fb.png",
+        "score": 6,
+        "snippet": "<img src=\"/assets/img/social_fb.png\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/assets/img/social_ig.png",
+        "score": 6,
+        "snippet": "<img src=\"/assets/img/social_ig.png\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/assets/img/social_tt.png",
+        "score": 6,
+        "snippet": "<img src=\"/assets/img/social_tt.png\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/media/66b9e2b7b9e93bb057e53d49c145f6fb.webp",
+        "score": 6,
+        "snippet": "<img src=\"/media/66b9e2b7b9e93bb057e53d49c145f6fb.webp\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/media/add8788f5dc9aee6fdf51fdfbe2c763b.webp",
+        "score": 6,
+        "snippet": "<img src=\"/media/add8788f5dc9aee6fdf51fdfbe2c763b.webp\" class=\"hover\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/media/e297dc0305f4c4960931ae170b5fdbcb.webp",
+        "score": 6,
+        "snippet": "<img src=\"/media/e297dc0305f4c4960931ae170b5fdbcb.webp\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/media/2e4aea6631b83d542f809a249e1ab172.webp",
+        "score": 6,
+        "snippet": "<img src=\"/media/2e4aea6631b83d542f809a249e1ab172.webp\" class=\"hover\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/media/f6f13da3043032f999d98f21bd0349b5.webp",
+        "score": 6,
+        "snippet": "<img src=\"/media/f6f13da3043032f999d98f21bd0349b5.webp\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/media/a10da89af993c66a3e9fe04b2c5c426c.webp",
+        "score": 6,
+        "snippet": "<img src=\"/media/a10da89af993c66a3e9fe04b2c5c426c.webp\" class=\"hover\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/media/5bfa0b3041a5a09e8cc4d9648f8a4a06.webp",
+        "score": 6,
+        "snippet": "<img src=\"/media/5bfa0b3041a5a09e8cc4d9648f8a4a06.webp\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/media/8e86164af2a53bfc50cd55698443f81f.webp",
+        "score": 6,
+        "snippet": "<img src=\"/media/8e86164af2a53bfc50cd55698443f81f.webp\" class=\"hover\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/media/afb1e7414522217328c6d5dbfb0d9187.webp",
+        "score": 6,
+        "snippet": "<img src=\"/media/afb1e7414522217328c6d5dbfb0d9187.webp\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/media/24a06b5ca99241065505bf3a4692fcda.webp",
+        "score": 6,
+        "snippet": "<img src=\"/media/24a06b5ca99241065505bf3a4692fcda.webp\" class=\"hover\">"
+      },
+      {
+        "url": "https://www.alfajores-jorgito.com/media/f7f2858f7ea9a4bb9b5802f96991b217.webp",
+        "score": 6,
+        "snippet": "<img src=\"/media/f7f2858f7ea9a4bb9b5802f96991b217.webp\">"
+      }
+    ]
+  },
+  {
+    "id": "chocolinas",
+    "site": "https://www.bagley.com.ar/Marcas-Chocolinas.aspx",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.bagley.com.ar/images/mardet-chocolinas.jpg",
+        "score": 6,
+        "snippet": "<img src=\"images/mardet-chocolinas.jpg\" />"
+      }
+    ]
+  },
+  {
+    "id": "tita",
+    "site": "https://www.arcor.com/ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-fb.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-fb.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-tw.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-tw.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-in.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-in.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-yt.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-yt.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-ln.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-ln.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-grupo-arcor.png",
+        "score": 10,
+        "snippet": "<img class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/logo-grupo-arcor.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-share.svg",
+        "score": 10,
+        "snippet": "<img class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-share.svg\" alt=\"\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-x.svg",
+        "score": 10,
+        "snippet": "<img class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-x.svg\" alt=\"\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-arcor-2022.png",
+        "score": 10,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/logos/logo-arcor-2022.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-bagley.png",
+        "score": 10,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/logos/logo-bagley.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-la-serenisima.png",
+        "score": 10,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/logos/logo-la-serenisima.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-cartocor.png",
+        "score": 10,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/logos/logo-cartocor.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-arcor.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg logo\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-arcor.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/og-image.jpg",
+        "score": 0,
+        "snippet": "<meta property=\"og:image\" content=\"https://www.arcor.com/ar/dist/images/og-image.jpg\"/>"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/nav-quienes-somos.jpg",
+        "score": 0,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/nav-quienes-somos.jpg\" alt=\"\" title=\"\"/>"
+      }
+    ]
+  },
+  {
+    "id": "rhodesia",
+    "site": "https://www.arcor.com/ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-fb.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-fb.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-tw.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-tw.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-in.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-in.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-yt.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-yt.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-ln.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-ln.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-grupo-arcor.png",
+        "score": 10,
+        "snippet": "<img class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/logo-grupo-arcor.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-share.svg",
+        "score": 10,
+        "snippet": "<img class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-share.svg\" alt=\"\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-x.svg",
+        "score": 10,
+        "snippet": "<img class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-x.svg\" alt=\"\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-arcor-2022.png",
+        "score": 10,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/logos/logo-arcor-2022.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-bagley.png",
+        "score": 10,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/logos/logo-bagley.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-la-serenisima.png",
+        "score": 10,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/logos/logo-la-serenisima.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-cartocor.png",
+        "score": 10,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/logos/logo-cartocor.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-arcor.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg logo\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-arcor.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/og-image.jpg",
+        "score": 0,
+        "snippet": "<meta property=\"og:image\" content=\"https://www.arcor.com/ar/dist/images/og-image.jpg\"/>"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/nav-quienes-somos.jpg",
+        "score": 0,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/nav-quienes-somos.jpg\" alt=\"\" title=\"\"/>"
+      }
+    ]
+  },
+  {
+    "id": "aguila",
+    "site": "https://www.arcor.com/ar/",
+    "status": 200,
+    "candidates": []
+  },
+  {
+    "id": "cofler",
+    "site": "https://www.arcor.com/ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-fb.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-fb.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-tw.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-tw.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-in.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-in.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-yt.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-yt.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-ln.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-ln.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-grupo-arcor.png",
+        "score": 10,
+        "snippet": "<img class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/logo-grupo-arcor.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-share.svg",
+        "score": 10,
+        "snippet": "<img class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-share.svg\" alt=\"\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-x.svg",
+        "score": 10,
+        "snippet": "<img class=\"svg\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-x.svg\" alt=\"\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-arcor-2022.png",
+        "score": 10,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/logos/logo-arcor-2022.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-bagley.png",
+        "score": 10,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/logos/logo-bagley.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-la-serenisima.png",
+        "score": 10,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/logos/logo-la-serenisima.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/logo-cartocor.png",
+        "score": 10,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/logos/logo-cartocor.png\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/logos/ico-arcor.svg",
+        "score": 10,
+        "snippet": "<img alt=\"\" class=\"svg logo\" src=\"https://www.arcor.com/ar/dist/images/logos/ico-arcor.svg\">"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/og-image.jpg",
+        "score": 0,
+        "snippet": "<meta property=\"og:image\" content=\"https://www.arcor.com/ar/dist/images/og-image.jpg\"/>"
+      },
+      {
+        "url": "https://www.arcor.com/ar/dist/images/nav-quienes-somos.jpg",
+        "score": 0,
+        "snippet": "<img src=\"https://www.arcor.com/ar/dist/images/nav-quienes-somos.jpg\" alt=\"\" title=\"\"/>"
+      }
+    ]
+  },
+  {
+    "id": "rocklets",
+    "site": "https://www.mondelezinternational.com/argentina/index.html",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.mondelezinternational.com/assets/logo/mdlz-logo.jpg",
+        "score": 10,
+        "snippet": "<meta data-react-helmet=\"true\" property=\"twitter:image\" content=\"https://www.mondelezinternational.com/assets/logo/mdlz-logo.jpg\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/41J57D4a8H61xFmQK4YRDu/6684702e8c3e77ea6d163bdfa9cac02f/search-careers-orange.png?fm=webp&q=80",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/41J57D4a8H61xFmQK4YRDu/6684702e8c3e77ea6d163bdfa9cac02f/search-careers-orange.png?fm=webp&amp;q=80\" alt=\"searchCareersOrange\" class=\" \" width=\"50\" height=\"50\" aria-label=\"Search icon\" aria-hidden=\"\" tabindex=\"\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/307X2i2EOLzm5385OQS4K0/d9379097bbbc5522ac8f01aa21cfad47/Corp-Offices-tab.png?fm=webp&q=80",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/307X2i2EOLzm5385OQS4K0/d9379097bbbc5522ac8f01aa21cfad47/Corp-Offices-tab.png?fm=webp&amp;q=80\" alt=\"Corporate Offices\" class=\"mb-30 md:mb-0 w-auto h-full \" width=\"auto\" height=\"auto\" aria-hidden=\"\" tabindex=\"\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/1cKT6bvp8DQfQ6qX5nPlue/6a3d0eab31ebec3f9bc6cf0b50896adb/Planta-Pacheco-tab.png?fm=webp&q=80",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/1cKT6bvp8DQfQ6qX5nPlue/6a3d0eab31ebec3f9bc6cf0b50896adb/Planta-Pacheco-tab.png?fm=webp&amp;q=80\" alt=\"Planta Pacheco\" class=\"mb-30 md:mb-0 w-auto h-full \" width=\"auto\" height=\"auto\" aria-hidden=\"\" tabindex=\"\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/3mg36SlyKoeeHzYpjr8eJQ/a873e5cf9bd2941c2615a9dd4044c061/Planta-Villa-Mercedes-tab.png?fm=webp&q=80",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/3mg36SlyKoeeHzYpjr8eJQ/a873e5cf9bd2941c2615a9dd4044c061/Planta-Villa-Mercedes-tab.png?fm=webp&amp;q=80\" alt=\"Planta Villa Mercedes\" class=\"mb-30 md:mb-0 w-auto h-full \" width=\"auto\" height=\"auto\" aria-hidden=\"\" tabindex=\"\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/2BIiZEk8W2cEG1a3CbwaD4/87929b1a0dbd77dad09edd85e5d19fdc/Top_Employer_Global_2026.png",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/2BIiZEk8W2cEG1a3CbwaD4/87929b1a0dbd77dad09edd85e5d19fdc/Top_Employer_Global_2026.png\" alt=\"Top Employer Awards Global 2026\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/7KkCstWBaBdnw7I1Lravuw/7de22508f5e3f69cd14ae84536210c4d/top-employer-latin-america-2026.png",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/7KkCstWBaBdnw7I1Lravuw/7de22508f5e3f69cd14ae84536210c4d/top-employer-latin-america-2026.png\" alt=\"Top Employer Awards Latin America 2026\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/66r9ljomc8KvYugZdj6Gyf/60cf5ef8b1c79b9794c495667e677b19/top-employer-argentina-2026.png",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/66r9ljomc8KvYugZdj6Gyf/60cf5ef8b1c79b9794c495667e677b19/top-employer-argentina-2026.png\" alt=\"Top Employer Awards Argentina 2026\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/favicon-32x32.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"icon\" href=\"/favicon-32x32.png?v=af2d837f687754a78d28edb596b45c6c\" type=\"image/png\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/icons/icon-48x48.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"48x48\" href=\"/icons/icon-48x48.png?v=af2d837f687754a78d28edb596b45c6c\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/icons/icon-72x72.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"72x72\" href=\"/icons/icon-72x72.png?v=af2d837f687754a78d28edb596b45c6c\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/icons/icon-96x96.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"96x96\" href=\"/icons/icon-96x96.png?v=af2d837f687754a78d28edb596b45c6c\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/icons/icon-144x144.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"144x144\" href=\"/icons/icon-144x144.png?v=af2d837f687754a78d28edb596b45c6c\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/icons/icon-192x192.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"192x192\" href=\"/icons/icon-192x192.png?v=af2d837f687754a78d28edb596b45c6c\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/icons/icon-256x256.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"256x256\" href=\"/icons/icon-256x256.png?v=af2d837f687754a78d28edb596b45c6c\"/>"
+      }
+    ]
+  },
+  {
+    "id": "palitos-de-la-selva",
+    "site": "https://www.mondelezinternational.com/argentina/index.html",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.mondelezinternational.com/assets/logo/mdlz-logo.jpg",
+        "score": 10,
+        "snippet": "<meta data-react-helmet=\"true\" property=\"twitter:image\" content=\"https://www.mondelezinternational.com/assets/logo/mdlz-logo.jpg\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/41J57D4a8H61xFmQK4YRDu/6684702e8c3e77ea6d163bdfa9cac02f/search-careers-orange.png?fm=webp&q=80",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/41J57D4a8H61xFmQK4YRDu/6684702e8c3e77ea6d163bdfa9cac02f/search-careers-orange.png?fm=webp&amp;q=80\" alt=\"searchCareersOrange\" class=\" \" width=\"50\" height=\"50\" aria-label=\"Search icon\" aria-hidden=\"\" tabindex=\"\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/307X2i2EOLzm5385OQS4K0/d9379097bbbc5522ac8f01aa21cfad47/Corp-Offices-tab.png?fm=webp&q=80",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/307X2i2EOLzm5385OQS4K0/d9379097bbbc5522ac8f01aa21cfad47/Corp-Offices-tab.png?fm=webp&amp;q=80\" alt=\"Corporate Offices\" class=\"mb-30 md:mb-0 w-auto h-full \" width=\"auto\" height=\"auto\" aria-hidden=\"\" tabindex=\"\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/1cKT6bvp8DQfQ6qX5nPlue/6a3d0eab31ebec3f9bc6cf0b50896adb/Planta-Pacheco-tab.png?fm=webp&q=80",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/1cKT6bvp8DQfQ6qX5nPlue/6a3d0eab31ebec3f9bc6cf0b50896adb/Planta-Pacheco-tab.png?fm=webp&amp;q=80\" alt=\"Planta Pacheco\" class=\"mb-30 md:mb-0 w-auto h-full \" width=\"auto\" height=\"auto\" aria-hidden=\"\" tabindex=\"\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/3mg36SlyKoeeHzYpjr8eJQ/a873e5cf9bd2941c2615a9dd4044c061/Planta-Villa-Mercedes-tab.png?fm=webp&q=80",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/3mg36SlyKoeeHzYpjr8eJQ/a873e5cf9bd2941c2615a9dd4044c061/Planta-Villa-Mercedes-tab.png?fm=webp&amp;q=80\" alt=\"Planta Villa Mercedes\" class=\"mb-30 md:mb-0 w-auto h-full \" width=\"auto\" height=\"auto\" aria-hidden=\"\" tabindex=\"\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/2BIiZEk8W2cEG1a3CbwaD4/87929b1a0dbd77dad09edd85e5d19fdc/Top_Employer_Global_2026.png",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/2BIiZEk8W2cEG1a3CbwaD4/87929b1a0dbd77dad09edd85e5d19fdc/Top_Employer_Global_2026.png\" alt=\"Top Employer Awards Global 2026\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/7KkCstWBaBdnw7I1Lravuw/7de22508f5e3f69cd14ae84536210c4d/top-employer-latin-america-2026.png",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/7KkCstWBaBdnw7I1Lravuw/7de22508f5e3f69cd14ae84536210c4d/top-employer-latin-america-2026.png\" alt=\"Top Employer Awards Latin America 2026\"/>"
+      },
+      {
+        "url": "https://images.ctfassets.net/zo243s55pyir/66r9ljomc8KvYugZdj6Gyf/60cf5ef8b1c79b9794c495667e677b19/top-employer-argentina-2026.png",
+        "score": 0,
+        "snippet": "<img src=\"https://images.ctfassets.net/zo243s55pyir/66r9ljomc8KvYugZdj6Gyf/60cf5ef8b1c79b9794c495667e677b19/top-employer-argentina-2026.png\" alt=\"Top Employer Awards Argentina 2026\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/favicon-32x32.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"icon\" href=\"/favicon-32x32.png?v=af2d837f687754a78d28edb596b45c6c\" type=\"image/png\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/icons/icon-48x48.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"48x48\" href=\"/icons/icon-48x48.png?v=af2d837f687754a78d28edb596b45c6c\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/icons/icon-72x72.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"72x72\" href=\"/icons/icon-72x72.png?v=af2d837f687754a78d28edb596b45c6c\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/icons/icon-96x96.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"96x96\" href=\"/icons/icon-96x96.png?v=af2d837f687754a78d28edb596b45c6c\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/icons/icon-144x144.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"144x144\" href=\"/icons/icon-144x144.png?v=af2d837f687754a78d28edb596b45c6c\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/icons/icon-192x192.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"192x192\" href=\"/icons/icon-192x192.png?v=af2d837f687754a78d28edb596b45c6c\"/>"
+      },
+      {
+        "url": "https://www.mondelezinternational.com/icons/icon-256x256.png?v=af2d837f687754a78d28edb596b45c6c",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" sizes=\"256x256\" href=\"/icons/icon-256x256.png?v=af2d837f687754a78d28edb596b45c6c\"/>"
+      }
+    ]
+  },
+  {
+    "id": "flynn-paff",
+    "site": "https://www.georgalos.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2024/07/georgalos_logo.png",
+        "score": 10,
+        "snippet": "<img width=\"235\" height=\"87\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2024/07/georgalos_logo.png\" class=\"attachment-large size-large wp-image-16\" alt=\"\" srcset=\"https://www.georgalos.com.ar/wp-content/uploads/2024/07/georgalos_logo.png 235w, https://www.georgalos.com.ar/wp-content/upload"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2026/03/logo-zucoa.webp",
+        "score": 10,
+        "snippet": "<img fetchpriority=\"high\" decoding=\"async\" width=\"347\" height=\"347\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2026/03/logo-zucoa.webp\" class=\"jet-listing-dynamic-image__img attachment-full size-full\" alt=\"logo zucoa\" srcset=\"https://www.georgalos.com.ar/wp-content/uploads/2026/03/logo-zuc"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2026/04/logo-FullMani.png",
+        "score": 10,
+        "snippet": "<img decoding=\"async\" width=\"347\" height=\"347\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2026/04/logo-FullMani.png\" class=\"jet-listing-dynamic-image__img attachment-full size-full\" alt=\"logo FullMani\" srcset=\"https://www.georgalos.com.ar/wp-content/uploads/2026/04/logo-FullMani.png 347w, "
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2026/06/FLYNN-PAFF-georgalos.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"347\" height=\"347\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2026/06/FLYNN-PAFF-georgalos.png\" class=\"jet-listing-dynamic-image__img attachment-full size-full\" alt=\"FLYNN-PAFF-georgalos\" srcset=\"https://www.georgalos.com.ar/wp-content/uploads/2026/06/FLYNN-PAFF"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2026/06/FLYNNIES-georgalos.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"347\" height=\"347\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2026/06/FLYNNIES-georgalos.png\" class=\"jet-listing-dynamic-image__img attachment-full size-full\" alt=\"FLYNNIES-georgalos\" srcset=\"https://www.georgalos.com.ar/wp-content/uploads/2026/06/FLYNNIES-georg"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2026/06/georgalos-header-01.png",
+        "score": 3,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"826\" height=\"794\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2026/06/georgalos-header-01.png\" class=\"attachment-full size-full wp-image-11032\" alt=\"\" srcset=\"https://www.georgalos.com.ar/wp-content/uploads/2026/06/georgalos-header-01.png 826w, ht"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2026/06/georgalos-header-02-1024x790-1.png",
+        "score": 3,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"790\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2026/06/georgalos-header-02-1024x790-1.png\" class=\"attachment-full size-full wp-image-11033\" alt=\"\" srcset=\"https://www.georgalos.com.ar/wp-content/uploads/2026/06/georgalos-header-02-"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2024/08/header_bg_up.png",
+        "score": 3,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"1676\" height=\"108\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2024/08/header_bg_up.png\" class=\"attachment-full size-full wp-image-200\" alt=\"\" srcset=\"https://www.georgalos.com.ar/wp-content/uploads/2024/08/header_bg_up.png 1676w, https://www.geor"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2024/08/header_bg_2-1024x155.png",
+        "score": 3,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"155\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2024/08/header_bg_2-1024x155.png\" class=\"attachment-large size-large wp-image-222\" alt=\"\" srcset=\"https://www.georgalos.com.ar/wp-content/uploads/2024/08/header_bg_2-1024x155.png 1024w"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/plugins/translatepress-multilingual/assets/images/flags/es_AR.png",
+        "score": 0,
+        "snippet": "<img class=\"trp-flag-image\" src=\"https://www.georgalos.com.ar/wp-content/plugins/translatepress-multilingual/assets/images/flags/es_AR.png\" width=\"18\" height=\"12\" alt=\"es_AR\" title=\"Spanish\">"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/plugins/translatepress-multilingual/assets/images/flags/en_US.png",
+        "score": 0,
+        "snippet": "<img class=\"trp-flag-image\" src=\"https://www.georgalos.com.ar/wp-content/plugins/translatepress-multilingual/assets/images/flags/en_US.png\" width=\"18\" height=\"12\" alt=\"en_US\" title=\"English\">"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2024/08/shade_red_down-1024x155.png",
+        "score": 0,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"1024\" height=\"155\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2024/08/shade_red_down-1024x155.png\" class=\"attachment-large size-large wp-image-120\" alt=\"\" srcset=\"https://www.georgalos.com.ar/wp-content/uploads/2024/08/shade_red_down-1024x155.png"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2026/06/IMAGEN-GEORGALOS-HELADOS-MARCAS-2.png",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" class=\"swiper-slide-image\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2026/06/IMAGEN-GEORGALOS-HELADOS-MARCAS-2.png\" alt=\"IMAGEN-GEORGALOS-HELADOS-MARCAS-2\" />"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2026/06/Sin-titulo-1671-x-834-px-1366-x-915-px-1200-x-675-px.png",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" class=\"swiper-slide-image\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2026/06/Sin-titulo-1671-x-834-px-1366-x-915-px-1200-x-675-px.png\" alt=\"Sin-titulo-1671-x-834-px-1366-x-915-px-1200-x-675-px\" />"
+      },
+      {
+        "url": "https://www.georgalos.com.ar/wp-content/uploads/2026/04/banner-FM-2.webp",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" class=\"swiper-slide-image\" src=\"https://www.georgalos.com.ar/wp-content/uploads/2026/04/banner-FM-2.webp\" alt=\"banner-FM-2\" />"
+      }
+    ]
+  },
+  {
+    "id": "don-satur",
+    "site": "https://www.donsatur.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2020/11/logo-don-satur-RGB-head.png",
+        "score": 16,
+        "snippet": "<img itemprop=\"image\" class=\"mobile\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2020/11/logo-don-satur-RGB-head.png\" alt=\"Logo\"/>"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2020/11/logo-don-satur-RGB.png",
+        "score": 16,
+        "snippet": "<img itemprop=\"image\" data-width=\"479\" data-height=\"262\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2020/11/logo-don-satur-RGB.png\" alt=\"donsa\">"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2020/11/logo-don-satur-RGB-300x164.png",
+        "score": 16,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" class=\"alignnone wp-image-273\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2020/11/logo-don-satur-RGB-300x164.png\" alt=\"\" width=\"221\" height=\"121\" srcset=\"https://www.donsatur.com.ar/wp-content/uploads/2020/11/logo-don-satur-RGB-300x164.png 300w, https://"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2020/11/02.jpg",
+        "score": 6,
+        "snippet": "<img itemprop=\"image\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2020/11/02.jpg\" alt=\"donsa\">"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2020/11/abuelo-redondo.jpg",
+        "score": 6,
+        "snippet": "<img fetchpriority=\"high\" decoding=\"async\" width=\"480\" height=\"480\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2020/11/abuelo-redondo.jpg\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"abuelo-redondo\" srcset=\"https://www.donsatur.com.ar/wp-content/uploads/2020/11/abuelo-redondo."
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2024/01/03-bizcochos.jpg",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" itemprop=\"image\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2024/01/03-bizcochos.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2024/01/02-bizcochos.jpg",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" itemprop=\"image\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2024/01/02-bizcochos.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2024/01/01-bizcochos.jpg",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" itemprop=\"image\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2024/01/01-bizcochos.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2024/01/04-bizcochos.jpg",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" itemprop=\"image\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2024/01/04-bizcochos.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2024/01/05-bizcochos.jpg",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" itemprop=\"image\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2024/01/05-bizcochos.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2024/01/don-satur-animado.jpg",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" itemprop=\"image\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2024/01/don-satur-animado.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2024/01/001-talitas.jpg",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" itemprop=\"image\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2024/01/001-talitas.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2024/01/001-talitas-queso.jpg",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" itemprop=\"image\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2024/01/001-talitas-queso.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2024/01/001-talitas-semillas.jpg",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" itemprop=\"image\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2024/01/001-talitas-semillas.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.donsatur.com.ar/wp-content/uploads/2024/01/01-pepas.jpg",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" itemprop=\"image\" src=\"https://www.donsatur.com.ar/wp-content/uploads/2024/01/01-pepas.jpg\" alt=\"\" />"
+      }
+    ]
+  },
+  {
+    "id": "matarazzo",
+    "site": "https://www.molinos.com.ar/productos/matarazzo/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://test.molinos.com.ar/wp-content/uploads/2022/09/portada-matarazzo2.webp",
+        "score": 6,
+        "snippet": "<meta property=\"og:image\" content=\"https://test.molinos.com.ar/wp-content/uploads/2022/09/portada-matarazzo2.webp\">"
+      },
+      {
+        "url": "https://www.molinos.com.ar/wp-content/uploads/2023/03/favicon.png-350x350.webp",
+        "score": -5,
+        "snippet": "<meta name=\"msapplication-TileImage\" content=\"https://www.molinos.com.ar/wp-content/uploads/2023/03/favicon.png-350x350.webp\">"
+      }
+    ]
+  },
+  {
+    "id": "la-campagnola",
+    "site": "https://www.lacampagnola.com/",
+    "status": 503,
+    "candidates": []
+  },
+  {
+    "id": "la-saltena",
+    "site": "https://www.lasaltena.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/themes/lasaltena/images/logo.png",
+        "score": 16,
+        "snippet": "<img class=\"logo\" src=\"https://www.lasaltena.com.ar/wp-content/themes/lasaltena/images/logo.png\" alt=\"La Salteña\" />"
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/uploads/2020/03/facebook-square-brands-20x20.png.webp",
+        "score": 8,
+        "snippet": "<img width=\"20\" height=\"20\" src=\"https://www.lasaltena.com.ar/wp-content/uploads/2020/03/facebook-square-brands-20x20.png.webp\" class=\"hovered-image menu-image-title-after\" alt=\"\" style=\"margin-left: -20px;\" decoding=\"async\" />"
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/uploads/2020/03/instagram-brands-20x20.png.webp",
+        "score": 8,
+        "snippet": "<img width=\"20\" height=\"20\" src=\"https://www.lasaltena.com.ar/wp-content/uploads/2020/03/instagram-brands-20x20.png.webp\" class=\"hovered-image menu-image-title-after\" alt=\"\" style=\"margin-left: -20px;\" decoding=\"async\" />"
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/uploads/2020/03/youtube-20x20.png.webp",
+        "score": 6,
+        "snippet": "<img width=\"20\" height=\"20\" src=\"https://www.lasaltena.com.ar/wp-content/uploads/2020/03/youtube-20x20.png.webp\" class=\"hovered-image menu-image-title-after\" alt=\"\" style=\"margin-left: -20px;\" decoding=\"async\" />"
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/uploads/2021/09/slider-principal.jpg-523x307.webp",
+        "score": 6,
+        "snippet": "<img src=\"https://www.lasaltena.com.ar/wp-content/uploads/2021/09/slider-principal.jpg-523x307.webp\" width=\"523\" height=\"307\" srcset=\"https://www.lasaltena.com.ar/wp-content/uploads/2021/09/slider-principal.jpg-417x245.webp 417w, https://www.lasaltena.com.ar/wp-content/uploads/2021/09/slider-princip"
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/uploads/2020/02/tartas-523x307.jpg.webp",
+        "score": 6,
+        "snippet": "<img src=\"https://www.lasaltena.com.ar/wp-content/uploads/2020/02/tartas-523x307.jpg.webp\" width=\"523\" height=\"307\" srcset=\"https://www.lasaltena.com.ar/wp-content/uploads/2020/02/tartas-417x245.jpg.webp 417w, https://www.lasaltena.com.ar/wp-content/uploads/2020/02/tartas-523x307.jpg.webp 523w\" alt="
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/uploads/2020/02/pastas-523x307.jpg.webp",
+        "score": 6,
+        "snippet": "<img src=\"https://www.lasaltena.com.ar/wp-content/uploads/2020/02/pastas-523x307.jpg.webp\" width=\"523\" height=\"307\" srcset=\"https://www.lasaltena.com.ar/wp-content/uploads/2020/02/pastas-417x245.jpg.webp 417w, https://www.lasaltena.com.ar/wp-content/uploads/2020/02/pastas-523x307.jpg.webp 523w\" alt="
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/uploads/2020/03/salsasHome-523x307.jpg.webp",
+        "score": 6,
+        "snippet": "<img src=\"https://www.lasaltena.com.ar/wp-content/uploads/2020/03/salsasHome-523x307.jpg.webp\" width=\"523\" height=\"307\" srcset=\"https://www.lasaltena.com.ar/wp-content/uploads/2020/03/salsasHome-417x245.jpg.webp 417w, https://www.lasaltena.com.ar/wp-content/uploads/2020/03/salsasHome-523x307.jpg.web"
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/uploads/2020/02/linea-kids-250x529-nuevo.jpg",
+        "score": 6,
+        "snippet": "<img src=\" https://www.lasaltena.com.ar/wp-content/uploads/2020/02/linea-kids-250x529-nuevo.jpg\"/>"
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/uploads/2020/02/recetas-redes-250x529-01-260x549.jpg.webp",
+        "score": 6,
+        "snippet": "<img src=\" https://www.lasaltena.com.ar/wp-content/uploads/2020/02/recetas-redes-250x529-01-260x549.jpg.webp\"/>"
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/themes/lasaltena/img/facebookWhite.png.webp",
+        "score": 6,
+        "snippet": "<img id=\"facebook\" src=\"https://www.lasaltena.com.ar/wp-content/themes/lasaltena/img/facebookWhite.png.webp\" />"
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/themes/lasaltena/img/InstagramWhite.png.webp",
+        "score": 6,
+        "snippet": "<img id=\"instagram\" src=\"https://www.lasaltena.com.ar/wp-content/themes/lasaltena/img/InstagramWhite.png.webp\" />"
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/uploads/2020/02/FOP-WEB-LASA-libreGluten__530x530px.jpg",
+        "score": 6,
+        "snippet": "<img src=\" https://www.lasaltena.com.ar/wp-content/uploads/2020/02/FOP-WEB-LASA-libreGluten__530x530px.jpg\"/>"
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/plugins/cookie-law-info/lite/frontend/images/close.svg",
+        "score": 6,
+        "snippet": "<img src=\"https://www.lasaltena.com.ar/wp-content/plugins/cookie-law-info/lite/frontend/images/close.svg\" alt=\"\">"
+      },
+      {
+        "url": "https://www.lasaltena.com.ar/wp-content/uploads/2026/02/cropped-favicon-32x32.png",
+        "score": 1,
+        "snippet": "<link rel=\"icon\" href=\"https://www.lasaltena.com.ar/wp-content/uploads/2026/02/cropped-favicon-32x32.png\" sizes=\"32x32\" />"
+      }
+    ]
+  },
+  {
+    "id": "exquisita",
+    "site": "https://www.molinos.com.ar/productos/exquisita/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://test.molinos.com.ar/wp-content/uploads/2022/09/portada-exquisita.webp",
+        "score": 6,
+        "snippet": "<meta property=\"og:image\" content=\"https://test.molinos.com.ar/wp-content/uploads/2022/09/portada-exquisita.webp\">"
+      },
+      {
+        "url": "https://www.molinos.com.ar/wp-content/uploads/2023/03/favicon.png-350x350.webp",
+        "score": -5,
+        "snippet": "<meta name=\"msapplication-TileImage\" content=\"https://www.molinos.com.ar/wp-content/uploads/2023/03/favicon.png-350x350.webp\">"
+      }
+    ]
+  },
+  {
+    "id": "cruz-de-malta",
+    "site": "https://www.molinos.com.ar/productos/cruz-de-malta/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://test.molinos.com.ar/wp-content/uploads/2022/09/2cruz-de-malta.webp",
+        "score": 6,
+        "snippet": "<meta property=\"og:image\" content=\"https://test.molinos.com.ar/wp-content/uploads/2022/09/2cruz-de-malta.webp\">"
+      },
+      {
+        "url": "https://www.molinos.com.ar/wp-content/uploads/2023/03/favicon.png-350x350.webp",
+        "score": -5,
+        "snippet": "<meta name=\"msapplication-TileImage\" content=\"https://www.molinos.com.ar/wp-content/uploads/2023/03/favicon.png-350x350.webp\">"
+      }
+    ]
+  },
+  {
+    "id": "nobleza-gaucha",
+    "site": "https://www.molinos.com.ar/productos/nobleza-gaucha/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://test.molinos.com.ar/wp-content/uploads/2022/09/logo_nobleza.webp",
+        "score": 16,
+        "snippet": "<meta property=\"og:image\" content=\"https://test.molinos.com.ar/wp-content/uploads/2022/09/logo_nobleza.webp\">"
+      },
+      {
+        "url": "https://www.molinos.com.ar/wp-content/uploads/2023/03/favicon.png-350x350.webp",
+        "score": -5,
+        "snippet": "<meta name=\"msapplication-TileImage\" content=\"https://www.molinos.com.ar/wp-content/uploads/2023/03/favicon.png-350x350.webp\">"
+      }
+    ]
+  },
+  {
+    "id": "taragui",
+    "site": "https://www.taragui.com/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://static.wixstatic.com/media/fdb90a_3b4fb8b1e7564638b4b1b8c8555ecb43~mv2.png/v1/fill/w_215,h_53,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fdb90a_3b4fb8b1e7564638b4b1b8c8555ecb43~mv2.png",
+        "score": 16,
+        "snippet": "<img fetchpriority=\"high\" sizes=\"215px\" srcSet=\"https://static.wixstatic.com/media/fdb90a_3b4fb8b1e7564638b4b1b8c8555ecb43~mv2.png/v1/fill/w_215,h_53,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/fdb90a_3b4fb8b1e7564638b4b1b8c8555ecb43~mv2.png 1x, https://static.wixstatic.com/media/fdb90a_3b4fb"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/fdb90a_b637fb66165b4dfdb6d690d67c5078e8~mv2.webp/v1/fill/w_652,h_377,al_c,lg_1,q_80,enc_avif,quality_auto/fdb90a_b637fb66165b4dfdb6d690d67c5078e8~mv2.webp",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" sizes=\"938px\" srcSet=\"https://static.wixstatic.com/media/fdb90a_b637fb66165b4dfdb6d690d67c5078e8~mv2.webp/v1/fill/w_652,h_377,al_c,lg_1,q_80,enc_avif,quality_auto/fdb90a_b637fb66165b4dfdb6d690d67c5078e8~mv2.webp 1x, https://static.wixstatic.com/media/fdb90a_b637fb66165b4dfdb6d690"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/dfa120_c4ea4b81a4b8496587681a1c0f0418cd%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/dfa120_c4ea4b81a4b8496587681a1c0f0418cd%7Emv2.png",
+        "score": 0,
+        "snippet": "<link rel=\"icon\" sizes=\"192x192\" href=\"https://static.wixstatic.com/media/dfa120_c4ea4b81a4b8496587681a1c0f0418cd%7Emv2.png/v1/fill/w_192%2Ch_192%2Clg_1%2Cusm_0.66_1.00_0.01/dfa120_c4ea4b81a4b8496587681a1c0f0418cd%7Emv2.png\" type=\"image/png\"/>"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/dfa120_c4ea4b81a4b8496587681a1c0f0418cd%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/dfa120_c4ea4b81a4b8496587681a1c0f0418cd%7Emv2.png",
+        "score": 0,
+        "snippet": "<!-- <link rel=\"mask-icon\" href=\"https://static.wixstatic.com/media/dfa120_c4ea4b81a4b8496587681a1c0f0418cd%7Emv2.png/v1/fill/w_32%2Ch_32%2Clg_1%2Cusm_0.66_1.00_0.01/dfa120_c4ea4b81a4b8496587681a1c0f0418cd%7Emv2.png\">"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/dfa120_c4ea4b81a4b8496587681a1c0f0418cd%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/dfa120_c4ea4b81a4b8496587681a1c0f0418cd%7Emv2.png",
+        "score": 0,
+        "snippet": "<link rel=\"apple-touch-icon\" href=\"https://static.wixstatic.com/media/dfa120_c4ea4b81a4b8496587681a1c0f0418cd%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/dfa120_c4ea4b81a4b8496587681a1c0f0418cd%7Emv2.png\" type=\"image/png\"/>"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/fdb90a_62b7a94460b541f88d17137c1d8fad74~mv2.png/v1/fill/w_42,h_21,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/fdb90a_62b7a94460b541f88d17137c1d8fad74~mv2.png",
+        "score": 0,
+        "snippet": "<img src=\"https://static.wixstatic.com/media/fdb90a_62b7a94460b541f88d17137c1d8fad74~mv2.png/v1/fill/w_42,h_21,al_c,q_85,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/fdb90a_62b7a94460b541f88d17137c1d8fad74~mv2.png\" alt=\"bg-video-top.png\" style=\"width:100%;height:100%;object-fit:cover;object-posit"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/fdb90a_3b442caaadda4a41994d1860f25642bc~mv2.webp/v1/fill/w_360,h_181,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fdb90a_3b442caaadda4a41994d1860f25642bc~mv2.webp",
+        "score": 0,
+        "snippet": "<img loading=\"lazy\" sizes=\"360px\" srcSet=\"https://static.wixstatic.com/media/fdb90a_3b442caaadda4a41994d1860f25642bc~mv2.webp/v1/fill/w_360,h_181,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/fdb90a_3b442caaadda4a41994d1860f25642bc~mv2.webp 1x, https://static.wixstatic.com/media/fdb90a_3b442caa"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/fdb90a_6da2278f94284486b12ba859b714f7cc~mv2.webp/v1/fill/w_360,h_181,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/como_cebar_un_buen_mate.webp",
+        "score": 0,
+        "snippet": "<img loading=\"lazy\" sizes=\"360px\" srcSet=\"https://static.wixstatic.com/media/fdb90a_6da2278f94284486b12ba859b714f7cc~mv2.webp/v1/fill/w_360,h_181,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/como_cebar_un_buen_mate.webp 1x, https://static.wixstatic.com/media/fdb90a_6da2278f94284486b12ba859b714"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/fdb90a_beced5cacff54b07955c0b1c9cc8f388~mv2.webp/v1/fill/w_360,h_181,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/10_excelentes_beneficios.webp",
+        "score": 0,
+        "snippet": "<img loading=\"lazy\" sizes=\"360px\" srcSet=\"https://static.wixstatic.com/media/fdb90a_beced5cacff54b07955c0b1c9cc8f388~mv2.webp/v1/fill/w_360,h_181,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/10_excelentes_beneficios.webp 1x, https://static.wixstatic.com/media/fdb90a_beced5cacff54b07955c0b1c9cc"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png",
+        "score": 0,
+        "snippet": "<img sizes=\"25px\" srcSet=\"https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_f4e3e7f537ff4762a1914aa14e3e36b9~mv2.png 1x, https://static.wixstatic.com/media/11062b_f4e3e7f537ff4762a1914aa14e3e"
+      },
+      {
+        "url": "https://static.wixstatic.com/media/11062b_cef3b719166a4815b446d4dcfcb6120d~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_cef3b719166a4815b446d4dcfcb6120d~mv2.png",
+        "score": 0,
+        "snippet": "<img sizes=\"25px\" srcSet=\"https://static.wixstatic.com/media/11062b_cef3b719166a4815b446d4dcfcb6120d~mv2.png/v1/fill/w_25,h_25,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/11062b_cef3b719166a4815b446d4dcfcb6120d~mv2.png 1x, https://static.wixstatic.com/media/11062b_cef3b719166a4815b446d4dcfcb6"
+      }
+    ]
+  },
+  {
+    "id": "amanda",
+    "site": "https://yerbamanda.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://yerbamanda.com.ar/wp-content/uploads/2015/11/logo_yerba-mate-amanda.png",
+        "score": 16,
+        "snippet": "<img src=\"https://yerbamanda.com.ar/wp-content/uploads/2015/11/logo_yerba-mate-amanda.png\" srcset=\"https://yerbamanda.com.ar/wp-content/uploads/2015/11/logo_yerba-mate-amanda.png 1x\" width=\"174\" height=\"57\" alt=\"Yerba Mate Amanda Logo\" data-retina_logo_url=\"\" class=\"fusion-standard-logo\" />"
+      },
+      {
+        "url": "https://yerbamanda.com.ar/wp-content/uploads/2018/04/icono-mate.png",
+        "score": 6,
+        "snippet": "<img width=\"60\" height=\"94\" data-no-lazy=\"1\" class=\"skip-lazy\" alt=\"loader image\" src=\"https://yerbamanda.com.ar/wp-content/uploads/2018/04/icono-mate.png\">"
+      },
+      {
+        "url": "https://yerbamanda.com.ar/wp-content/uploads/2015/12/fb-icon.png",
+        "score": 6,
+        "snippet": "<img src=\"https://yerbamanda.com.ar/wp-content/uploads/2015/12/fb-icon.png\">"
+      },
+      {
+        "url": "https://yerbamanda.com.ar/wp-content/uploads/2015/12/tw-icon.png",
+        "score": 6,
+        "snippet": "<img src=\"https://yerbamanda.com.ar/wp-content/uploads/2015/12/tw-icon.png\">"
+      },
+      {
+        "url": "https://yerbamanda.com.ar/wp-content/uploads/2017/07/instagram-icon.png",
+        "score": 6,
+        "snippet": "<img src=\"https://yerbamanda.com.ar/wp-content/uploads/2017/07/instagram-icon.png\">"
+      },
+      {
+        "url": "https://yerbamanda.com.ar/wp-content/uploads/2015/12/tienda-icon.png",
+        "score": 6,
+        "snippet": "<img src=\"https://yerbamanda.com.ar/wp-content/uploads/2015/12/tienda-icon.png\">"
+      },
+      {
+        "url": "https://yerbamanda.com.ar/wp-content/uploads/2017/06/en-icon.png",
+        "score": 6,
+        "snippet": "<img src=\"https://yerbamanda.com.ar/wp-content/uploads/2017/06/en-icon.png\">"
+      },
+      {
+        "url": "https://yerbamanda.com.ar/wp-content/uploads/2021/01/Banner-tienda-Amanda-web-980x450-E.png",
+        "score": 6,
+        "snippet": "<img data-src=\"//yerbamanda.com.ar/wp-content/uploads/2021/01/Banner-tienda-Amanda-web-980x450-E.png\" width=\"0\" height=\"0\" data-dbsrc=\"Ly95ZXJiYW1hbmRhLmNvbS5hci93cC1jb250ZW50L3VwbG9hZHMvMjAyMS8wMS9CYW5uZXItdGllbmRhLUFtYW5kYS13ZWItOTgweDQ1MC1FLnBuZw==\"/>"
+      },
+      {
+        "url": "https://yerbamanda.com.ar/wp-content/uploads/2017/07/banner-mate-bar.jpg",
+        "score": 6,
+        "snippet": "<img fetchpriority=\"high\" decoding=\"async\" width=\"300\" height=\"282\" src=\"https://yerbamanda.com.ar/wp-content/uploads/2017/07/banner-mate-bar.jpg\" alt class=\"img-responsive wp-image-892\" srcset=\"https://yerbamanda.com.ar/wp-content/uploads/2017/07/banner-mate-bar-200x188.jpg 200w, https://yerbamanda"
+      },
+      {
+        "url": "https://yerbamanda.com.ar/wp-content/uploads/2017/07/banner-tienda.jpg",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"300\" height=\"282\" src=\"https://yerbamanda.com.ar/wp-content/uploads/2017/07/banner-tienda.jpg\" alt class=\"img-responsive wp-image-891\" srcset=\"https://yerbamanda.com.ar/wp-content/uploads/2017/07/banner-tienda-200x188.jpg 200w, https://yerbamanda.com.ar/wp-content/upload"
+      }
+    ]
+  },
+  {
+    "id": "playadito",
+    "site": "https://cooperativaliebig.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/06/logo_coopliebig_negro-2.png",
+        "score": 10,
+        "snippet": "<img src=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/06/logo_coopliebig_negro-2.png\" width=\"260\" height=\"50\" alt=\"Cooperativa Agrícola de la Colonia Liebig\" id=\"logo\" data-height-percentage=\"57\" />"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/07/INSTITUCIONALlogo-acero-completo.png",
+        "score": 10,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"250\" height=\"156\" src=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/07/INSTITUCIONALlogo-acero-completo.png\" alt=\"\" title=\"INSTITUCIONALlogo acero completo\" class=\"wp-image-6835\" />"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/logoliebig-3.png",
+        "score": 10,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"250\" height=\"157\" src=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/logoliebig-3.png\" alt=\"\" title=\"logoliebig 3\" class=\"wp-image-5686\" />"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/logoliebigbn.png",
+        "score": 10,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"150\" height=\"94\" src=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/logoliebigbn.png\" alt=\"\" title=\"logoliebigbn\" class=\"wp-image-5707\" />"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/playadito24.png",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"176\" height=\"121\" src=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/playadito24.png\" alt=\"\" title=\"playadito24\" class=\"wp-image-6947\" />"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/tradicionalhomee2-1.jpg",
+        "score": 0,
+        "snippet": "<img fetchpriority=\"high\" decoding=\"async\" width=\"797\" height=\"800\" src=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/tradicionalhomee2-1.jpg\" alt=\"\" srcset=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/tradicionalhomee2-1.jpg 797w, https://cooperativaliebig.com.ar/wp-c"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/despaladalhomee2.jpg",
+        "score": 0,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"797\" height=\"800\" src=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/despaladalhomee2.jpg\" alt=\"\" srcset=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/despaladalhomee2.jpg 797w, https://cooperativaliebig.com.ar/wp-content/uploa"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/tererehomee3.jpg",
+        "score": 0,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"797\" height=\"800\" src=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/tererehomee3.jpg\" alt=\"\" srcset=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/tererehomee3.jpg 797w, https://cooperativaliebig.com.ar/wp-content/uploads/2024/"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/hierbaslhomee2.jpg",
+        "score": 0,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"797\" height=\"800\" src=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/hierbaslhomee2.jpg\" alt=\"\" srcset=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/08/hierbaslhomee2.jpg 797w, https://cooperativaliebig.com.ar/wp-content/uploads/2"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/liebig.png",
+        "score": 0,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"170\" height=\"93\" src=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/liebig.png\" alt=\"\" title=\"liebig\" class=\"wp-image-5703\" />"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/yemaipe.png",
+        "score": 0,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"164\" height=\"115\" src=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/yemaipe.png\" alt=\"\" title=\"yemaipe\" class=\"wp-image-5704\" />"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/cropped-web-liebig-favicon-32x32.png",
+        "score": -5,
+        "snippet": "<link rel=\"icon\" href=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/cropped-web-liebig-favicon-32x32.png\" sizes=\"32x32\" />"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/cropped-web-liebig-favicon-192x192.png",
+        "score": -5,
+        "snippet": "<link rel=\"icon\" href=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/cropped-web-liebig-favicon-192x192.png\" sizes=\"192x192\" />"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/cropped-web-liebig-favicon-180x180.png",
+        "score": -5,
+        "snippet": "<link rel=\"apple-touch-icon\" href=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/cropped-web-liebig-favicon-180x180.png\" />"
+      },
+      {
+        "url": "https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/cropped-web-liebig-favicon-270x270.png",
+        "score": -5,
+        "snippet": "<meta name=\"msapplication-TileImage\" content=\"https://cooperativaliebig.com.ar/wp-content/uploads/2024/05/cropped-web-liebig-favicon-270x270.png\" />"
+      }
+    ]
+  },
+  {
+    "id": "9-de-oro",
+    "site": "https://www.9deoro.com.ar/",
+    "status": null,
+    "candidates": [],
+    "error": "fetch failed"
+  },
+  {
+    "id": "canuelas",
+    "site": "https://www.molinocanuelas.com/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.molinocanuelas.com/sites/all/themes/molca/logo.png",
+        "score": 16,
+        "snippet": "<img src=\"https://www.molinocanuelas.com/sites/all/themes/molca/logo.png\" alt=\"Home\" />"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/logo_pietro_0.png?itok=FuNU8_oD",
+        "score": 16,
+        "snippet": "<img typeof=\"foaf:Image\" class=\"img-responsive\" src=\"https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/logo_pietro_0.png?itok=FuNU8_oD\" width=\"100\" height=\"100\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/Logo%20men%C3%BA%20box.png?itok=5IJGf5og",
+        "score": 16,
+        "snippet": "<img typeof=\"foaf:Image\" class=\"img-responsive\" src=\"https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/Logo%20men%C3%BA%20box.png?itok=5IJGf5og\" width=\"100\" height=\"100\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/canuelas_logo_0.png?itok=ZxU0lsYp",
+        "score": 16,
+        "snippet": "<img typeof=\"foaf:Image\" class=\"img-responsive\" src=\"https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/canuelas_logo_0.png?itok=ZxU0lsYp\" width=\"100\" height=\"100\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/9_de_oro_logo.png?itok=Bv3IU0N_",
+        "score": 16,
+        "snippet": "<img typeof=\"foaf:Image\" class=\"img-responsive\" src=\"https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/9_de_oro_logo.png?itok=Bv3IU0N_\" width=\"100\" height=\"100\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/logo_florencia_0_0.png?itok=FkVMpFQw",
+        "score": 16,
+        "snippet": "<img typeof=\"foaf:Image\" class=\"img-responsive\" src=\"https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/logo_florencia_0_0.png?itok=FkVMpFQw\" width=\"100\" height=\"100\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/san_agustin_logo.png?itok=fsDXDsMD",
+        "score": 16,
+        "snippet": "<img typeof=\"foaf:Image\" class=\"img-responsive\" src=\"https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/san_agustin_logo.png?itok=fsDXDsMD\" width=\"100\" height=\"100\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/horno_casero_logo.png?itok=OxNHF0Uk",
+        "score": 16,
+        "snippet": "<img typeof=\"foaf:Image\" class=\"img-responsive\" src=\"https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/horno_casero_logo.png?itok=OxNHF0Uk\" width=\"100\" height=\"100\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/logo_dulce_mama2.png?itok=enlpCc_C",
+        "score": 16,
+        "snippet": "<img typeof=\"foaf:Image\" class=\"img-responsive\" src=\"https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/logo_dulce_mama2.png?itok=enlpCc_C\" width=\"100\" height=\"100\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/all/themes/molca/img/logo-linkedin.png",
+        "score": 16,
+        "snippet": "<img src=\"/sites/all/themes/molca/img/logo-linkedin.png\">"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/all/themes/molca/img/logo-footer.png",
+        "score": 11,
+        "snippet": "<img class=\"logo_footer\" src=\"/sites/all/themes/molca/img/logo-footer.png\">"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/default/files/slider_lasqueeligen_0.jpg",
+        "score": 6,
+        "snippet": "<img typeof=\"foaf:Image\" class=\"img-responsive\" src=\"https://www.molinocanuelas.com/sites/default/files/slider_lasqueeligen_0.jpg\" width=\"1920\" height=\"415\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/default/files/slider_estamoscerca.jpg",
+        "score": 6,
+        "snippet": "<img typeof=\"foaf:Image\" class=\"img-responsive\" src=\"https://www.molinocanuelas.com/sites/default/files/slider_estamoscerca.jpg\" width=\"1920\" height=\"415\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/default/files/slider_lamasalta_0_0.jpg",
+        "score": 6,
+        "snippet": "<img typeof=\"foaf:Image\" class=\"img-responsive\" src=\"https://www.molinocanuelas.com/sites/default/files/slider_lamasalta_0_0.jpg\" width=\"1920\" height=\"415\" alt=\"\" />"
+      },
+      {
+        "url": "https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/mama_cocina.png?itok=GRnqADvT",
+        "score": 6,
+        "snippet": "<img typeof=\"foaf:Image\" class=\"img-responsive\" src=\"https://www.molinocanuelas.com/sites/default/files/styles/collapse/public/mama_cocina.png?itok=GRnqADvT\" width=\"100\" height=\"100\" alt=\"\" />"
+      }
+    ]
+  },
+  {
+    "id": "pureza",
+    "site": "https://www.molinos.com.ar/productos/pureza/",
+    "status": 404,
+    "candidates": [
+      {
+        "url": "https://www.molinos.com.ar/wp-content/uploads/2023/03/favicon.png-350x350.webp",
+        "score": -5,
+        "snippet": "<meta name=\"msapplication-TileImage\" content=\"https://www.molinos.com.ar/wp-content/uploads/2023/03/favicon.png-350x350.webp\">"
+      }
+    ]
+  },
+  {
+    "id": "capitan-del-espacio",
+    "site": "https://capitandelespacio.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/logo1.png",
+        "score": 16,
+        "snippet": "<img src=\"Prueba/capitan/images/logo1.png\" width=\"958\" height=\"160\">"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/bot.png",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/bot.png\" width=\"958\" height=\"24\" border=\"0\" usemap=\"#Map\">"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/pic1.png",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/pic1.png\" alt=\"\" />"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/pic2.png",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/pic2.png\" alt=\"\" />"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/pic4.png",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/pic4.png\" alt=\"\" />"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/pic3.png",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/pic3.png\" alt=\"\" />"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/tex.png",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/tex.png\" width=\"222\" height=\"220\">"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/leer.png",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/leer.png\" width=\"120\" height=\"20\">"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/chocolate.jpg",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/chocolate.jpg\" alt=\"\" width=\"300\" height=\"402\" border=\"0\" />"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan4/images/gallery.jpg",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan4/images/gallery.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/pack02.jpg",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/pack02.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/pack3.jpg",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/pack3.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/tapas.jpg",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/tapas.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/dis.jpg",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/dis.jpg\" alt=\"\" />"
+      },
+      {
+        "url": "https://capitandelespacio.com.ar/Prueba/capitan/images/pie2.png",
+        "score": 6,
+        "snippet": "<img src=\"Prueba/capitan/images/pie2.png\" width=\"250\" height=\"80\">"
+      }
+    ]
+  },
+  {
+    "id": "cunnington",
+    "site": "https://www.cunnington.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/04/logo.png",
+        "score": 16,
+        "snippet": "<img src=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/logo.png\" alt=\"Cunnington\" data-no-lazy=\"1\" />"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-decision-tomada.png",
+        "score": 6,
+        "snippet": "<img fetchpriority=\"high\" decoding=\"async\" width=\"838\" height=\"829\" src=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-decision-tomada.png\" class=\"attachment-large size-large wp-image-33\" alt=\"\" srcset=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-decision-tomada.png"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-cola.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"449\" height=\"673\" src=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-cola.png\" class=\"attachment-full size-full wp-image-526\" alt=\"\" srcset=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-cola.png 449w, https://www.cunnington.com.ar/wp-cont"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/05/home-cola-suave.png",
+        "score": 6,
+        "snippet": "<img decoding=\"async\" width=\"449\" height=\"673\" src=\"https://www.cunnington.com.ar/wp-content/uploads/2025/05/home-cola-suave.png\" class=\"attachment-full size-full wp-image-589\" alt=\"\" srcset=\"https://www.cunnington.com.ar/wp-content/uploads/2025/05/home-cola-suave.png 449w, https://www.cunnington.co"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-naranja.png",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"449\" height=\"673\" src=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-naranja.png\" class=\"attachment-full size-full wp-image-528\" alt=\"\" srcset=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-naranja.png 449w, https://www.cunn"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/05/home-naranja-suave.png",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"449\" height=\"673\" src=\"https://www.cunnington.com.ar/wp-content/uploads/2025/05/home-naranja-suave.png\" class=\"attachment-full size-full wp-image-590\" alt=\"\" srcset=\"https://www.cunnington.com.ar/wp-content/uploads/2025/05/home-naranja-suave.png 449w, http"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-pomelo.png",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"449\" height=\"673\" src=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-pomelo.png\" class=\"attachment-full size-full wp-image-529\" alt=\"\" srcset=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-pomelo.png 449w, https://www.cunnin"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/05/home-pomelo-suave.png",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"449\" height=\"673\" src=\"https://www.cunnington.com.ar/wp-content/uploads/2025/05/home-pomelo-suave.png\" class=\"attachment-full size-full wp-image-591\" alt=\"\" srcset=\"https://www.cunnington.com.ar/wp-content/uploads/2025/05/home-pomelo-suave.png 449w, https:"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-ginger-ale.png",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"449\" height=\"673\" src=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-ginger-ale.png\" class=\"attachment-full size-full wp-image-527\" alt=\"\" srcset=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-ginger-ale.png 449w, https://ww"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/05/home-indian-tonic.png",
+        "score": 6,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"449\" height=\"673\" src=\"https://www.cunnington.com.ar/wp-content/uploads/2025/05/home-indian-tonic.png\" class=\"attachment-full size-full wp-image-592\" alt=\"\" srcset=\"https://www.cunnington.com.ar/wp-content/uploads/2025/05/home-indian-tonic.png 449w, https:"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-campanas-1.jpg",
+        "score": 6,
+        "snippet": "<a href=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-campanas-1.jpg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"8e36bfb\" data-elementor-lightbox-title=\"home-campanas-1\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzYsInV"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-campanas-2.jpg",
+        "score": 6,
+        "snippet": "<a href=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-campanas-2.jpg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"8e36bfb\" data-elementor-lightbox-title=\"home-campanas-2\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzcsInV"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-campanas-3.jpg",
+        "score": 6,
+        "snippet": "<a href=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/home-campanas-3.jpg\" data-elementor-open-lightbox=\"yes\" data-elementor-lightbox-slideshow=\"8e36bfb\" data-elementor-lightbox-title=\"home-campanas-3\" data-e-action-hash=\"#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzgsInV"
+      },
+      {
+        "url": "https://www.cunnington.com.ar/wp-content/uploads/2025/04/favicon2.png",
+        "score": 1,
+        "snippet": "<meta name=\"msapplication-TileImage\" content=\"https://www.cunnington.com.ar/wp-content/uploads/2025/04/favicon2.png\" />"
+      }
+    ]
+  },
+  {
+    "id": "baggio",
+    "site": "https://www.baggio.com.ar/es/productos.php",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.baggio.com.ar/es/images/logo.png",
+        "score": 16,
+        "snippet": "<img class=\"img-responsive img-logo\" src=\"images/logo.png\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/es.png",
+        "score": 6,
+        "snippet": "<img width=\"16px\" src=\"images/es.png\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/en.png",
+        "score": 6,
+        "snippet": "<img width=\"16px\" src=\"images/en.png\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/br.png",
+        "score": 6,
+        "snippet": "<img width=\"16px\" src=\"images/br.png\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/cn.png",
+        "score": 6,
+        "snippet": "<img width=\"16px\" src=\"images/cn.png\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/categorias/1_Banner_20200318.jpg",
+        "score": 6,
+        "snippet": "<img src=\"images/categorias/1_Banner_20200318.jpg\" class=\"img-responsive\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/categorias/2_Banner_20200318.jpg",
+        "score": 6,
+        "snippet": "<img src=\"images/categorias/2_Banner_20200318.jpg\" class=\"img-responsive\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/categorias/3_Banner_20200318.jpg",
+        "score": 6,
+        "snippet": "<img src=\"images/categorias/3_Banner_20200318.jpg\" class=\"img-responsive\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/categorias/5_Banner_20200318.jpg",
+        "score": 6,
+        "snippet": "<img src=\"images/categorias/5_Banner_20200318.jpg\" class=\"img-responsive\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/categorias/6_Banner_20200318.jpg",
+        "score": 6,
+        "snippet": "<img src=\"images/categorias/6_Banner_20200318.jpg\" class=\"img-responsive\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/categorias/7_Banner_20200318.jpg",
+        "score": 6,
+        "snippet": "<img src=\"images/categorias/7_Banner_20200318.jpg\" class=\"img-responsive\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/categorias/9_Banner_20200318.jpg",
+        "score": 6,
+        "snippet": "<img src=\"images/categorias/9_Banner_20200318.jpg\" class=\"img-responsive\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/categorias/11_Banner_20200318.jpg",
+        "score": 6,
+        "snippet": "<img src=\"images/categorias/11_Banner_20200318.jpg\" class=\"img-responsive\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/instagram.png",
+        "score": 6,
+        "snippet": "<img src=\"images/instagram.png\" alt=\"img_instagram\">"
+      },
+      {
+        "url": "https://www.baggio.com.ar/es/images/tik_tok.png",
+        "score": 6,
+        "snippet": "<img src=\"images/tik_tok.png\" alt=\"img_tik_tok\">"
+      }
+    ]
+  },
+  {
+    "id": "citric",
+    "site": "https://jugoscitric.com/index.html",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://jugoscitric.com/img/citric-e1538746640999-55x55.png",
+        "score": 6,
+        "snippet": "<img class=\"vc_single_image-img \" img src=\"img/citric-e1538746640999-55x55.png\" width=\"55\" height=\"55\" alt=\"citric\" title=\"citric\">"
+      },
+      {
+        "url": "https://jugoscitric.com/img/whatsapp-white.png",
+        "score": 6,
+        "snippet": "<img style=\"vertical-align: middle; margin-right: 5px;\" src=\"img/whatsapp-white.png\" />"
+      },
+      {
+        "url": "https://jugoscitric.com/img/Citric-Icon-16x16.png",
+        "score": 1,
+        "snippet": "<meta name=\"msapplication-TileImage\" content=\"img/Citric-Icon-16x16.png\">"
+      }
+    ]
+  },
+  {
+    "id": "ivess",
+    "site": "https://ivess.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://ivess.com.ar/assets/images/logo-ivess-63.svg",
+        "score": 16,
+        "snippet": "<img src=\"assets/images/logo-ivess-63.svg\" alt=\"\" style=\"height: 5.1rem;\">"
+      },
+      {
+        "url": "https://ivess.com.ar/assets/images/logo-recetas-ivess-1-634x184.webp",
+        "score": 16,
+        "snippet": "<img src=\"assets/images/logo-recetas-ivess-1-634x184.webp\" alt=\"\">"
+      },
+      {
+        "url": "https://ivess.com.ar/assets/images/logo-ives60-inv.svg",
+        "score": 16,
+        "snippet": "<img src=\"assets/images/logo-ives60-inv.svg\" alt=\"\" style=\"height: 3.7rem;\">"
+      },
+      {
+        "url": "https://ivess.com.ar/assets/images/index-meta.jpg",
+        "score": 6,
+        "snippet": "<meta property=\"og:image\" content=\"assets/images/index-meta.jpg\">"
+      },
+      {
+        "url": "https://ivess.com.ar/assets/images/ico-ivess-86x86.png",
+        "score": 6,
+        "snippet": "<link rel=\"shortcut icon\" href=\"assets/images/ico-ivess-86x86.png\" type=\"image/x-icon\">"
+      },
+      {
+        "url": "https://ivess.com.ar/assets/images/soda-recetario-990x1082.webp",
+        "score": 6,
+        "snippet": "<img src=\"assets/images/soda-recetario-990x1082.webp\" alt=\"\">"
+      },
+      {
+        "url": "https://ivess.com.ar/assets/images/home2-1200x1491.jpeg",
+        "score": 6,
+        "snippet": "<img src=\"assets/images/home2-1200x1491.jpeg\" alt=\"\">"
+      },
+      {
+        "url": "https://ivess.com.ar/assets/images/eco-ivess.webp",
+        "score": 6,
+        "snippet": "<img src=\"assets/images/eco-ivess.webp\" alt=\"\">"
+      },
+      {
+        "url": "https://ivess.com.ar/assets/images/fc-1140x1140.webp",
+        "score": 6,
+        "snippet": "<img src=\"assets/images/fc-1140x1140.webp\" alt=\"\">"
+      },
+      {
+        "url": "https://ivess.com.ar/assets/images/normas-781x800.webp",
+        "score": 6,
+        "snippet": "<img src=\"assets/images/normas-781x800.webp\" alt=\"\">"
+      }
+    ]
+  },
+  {
+    "id": "imperial",
+    "site": "https://www.cervezaimperial.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://cdn.prod.website-files.com/67f7c181200a0bba78ce5d97/67f94fed45863ea2a0e86c70_Imperial_Logo_Negativo.png",
+        "score": 16,
+        "snippet": "<img src=\"https://cdn.prod.website-files.com/67f7c181200a0bba78ce5d97/67f94fed45863ea2a0e86c70_Imperial_Logo_Negativo.png\" loading=\"lazy\" sizes=\"100vw\" srcset=\"https://cdn.prod.website-files.com/67f7c181200a0bba78ce5d97/67f94fed45863ea2a0e86c70_Imperial_Logo_Negativo-p-500.png 500w, https://cdn.prod"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/67f7c181200a0bba78ce5d97/67fd364eda3c5e93f190cd25_webclip.png",
+        "score": 0,
+        "snippet": "<link href=\"https://cdn.prod.website-files.com/67f7c181200a0bba78ce5d97/67fd364eda3c5e93f190cd25_webclip.png\" rel=\"apple-touch-icon\"/>"
+      },
+      {
+        "url": "https://cdn.prod.website-files.com/67f7c181200a0bba78ce5d97/67fd364b9f4d83c037a9dd57_favicon.png",
+        "score": -5,
+        "snippet": "<link href=\"https://cdn.prod.website-files.com/67f7c181200a0bba78ce5d97/67fd364b9f4d83c037a9dd57_favicon.png\" rel=\"shortcut icon\" type=\"image/x-icon\"/>"
+      }
+    ]
+  },
+  {
+    "id": "patagonia",
+    "site": "https://www.cervezapatagonia.com.ar/",
+    "status": 200,
+    "candidates": []
+  },
+  {
+    "id": "prune",
+    "site": "https://www.prune.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.prune.com.ar/media/logo/stores/1/PRN-201.png",
+        "score": 16,
+        "snippet": "<img src=\"https://www.prune.com.ar/media/logo/stores/1/PRN-201.png\" title=\"Pr&#xFC;ne\" alt=\"Pr&#xFC;ne\" width=\"256\" />"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Logo_CyberMonday2.png",
+        "score": 16,
+        "snippet": "<img class=\"pagebuilder-mobile-only\" src=\"https://www.prune.com.ar/media/wysiwyg/Logo_CyberMonday2.png\" alt=\"\" title=\"\" data-element=\"mobile_image\" data-pb-style=\"EHS66EV\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-DESKTOP-01.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-hidden\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-DESKTOP-01.jpg\" alt=\"\" title=\"\" width=\"\" height=\"\" data-element=\"desktop_image\" data-pb-style=\"EDGQHQS\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-MOBILE-01.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-only\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-MOBILE-01.jpg\" alt=\"\" title=\"\" width=\"\" height=\"\" data-element=\"mobile_image\" data-pb-style=\"DX3L96V\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/08/UPTO50_PRN_DESK.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-hidden\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/08/UPTO50_PRN_DESK.jpg\" alt=\"\" title=\"\" width=\"\" height=\"\" data-element=\"desktop_image\" data-pb-style=\"RB80HHW\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/08/UPTO50_PRN_MOB.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-only\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/08/UPTO50_PRN_MOB.jpg\" alt=\"\" title=\"\" width=\"\" height=\"\" data-element=\"mobile_image\" data-pb-style=\"LJ79HNS\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-DESKTOP-02.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-hidden\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-DESKTOP-02.jpg\" alt=\"\" title=\"\" width=\"\" height=\"\" data-element=\"desktop_image\" data-pb-style=\"SAWGKNL\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-MOBILE-02.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-only\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-MOBILE-02.jpg\" alt=\"\" title=\"\" width=\"\" height=\"\" data-element=\"mobile_image\" data-pb-style=\"CM9JF21\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-DESKTOP-03.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-hidden\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-DESKTOP-03.jpg\" alt=\"\" title=\"\" width=\"\" height=\"\" data-element=\"desktop_image\" data-pb-style=\"ARB96EF\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-MOBILE-03.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-only\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-MOBILE-03.jpg\" alt=\"\" title=\"\" width=\"\" height=\"\" data-element=\"mobile_image\" data-pb-style=\"W369VK4\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-DESKTOP-04.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-hidden\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-DESKTOP-04.jpg\" alt=\"\" title=\"\" width=\"\" height=\"\" data-element=\"desktop_image\" data-pb-style=\"HV05MPT\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-MOBILE-04.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-only\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/08/PRN-CC-MOBILE-04.jpg\" alt=\"\" title=\"\" width=\"\" height=\"\" data-element=\"mobile_image\" data-pb-style=\"KB0L3LB\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/06/PRN-ALTO-INVIERNO-03-1.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-hidden\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/06/PRN-ALTO-INVIERNO-03-1.jpg\" alt=\"\" title=\"\" data-element=\"desktop_image\" data-pb-style=\"WW3NQU9\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/06/PRN-ALTO-INVIERNO-03-MOBILE.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-only\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/06/PRN-ALTO-INVIERNO-03-MOBILE.jpg\" alt=\"\" title=\"\" data-element=\"mobile_image\" data-pb-style=\"DBYPOIM\">"
+      },
+      {
+        "url": "https://www.prune.com.ar/media/wysiwyg/Home/2026/06/PRN-ALTO-INVIERNO-03-2.jpg",
+        "score": 6,
+        "snippet": "<img class=\"pagebuilder-mobile-hidden\" src=\"https://www.prune.com.ar/media/wysiwyg/Home/2026/06/PRN-ALTO-INVIERNO-03-2.jpg\" alt=\"\" title=\"\" data-element=\"desktop_image\" data-pb-style=\"HL9XB46\">"
+      }
+    ]
+  },
+  {
+    "id": "mimo-co",
+    "site": "https://www.mimo.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/c44acaeb-c1fe-4c9f-9e1b-47145863dcb1___e53b49b6b71a19bbea43dd0b2ac48ab9.svg",
+        "score": 16,
+        "snippet": "<img width=\"175\" alt=\"Mimo &amp; Co\" class=\"lazyload vtex-store-components-3-x-logoImage vtex-render-runtime-8-x-lazyload\" crossorigin=\"anonymous\" data-src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/c44acaeb-c1fe-4c9f-9e1b-47145863dcb1___e53b49b6b71a19bbea43dd0b2ac48ab9.s"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/e5b7867e-8357-4945-80f3-7ba823be5bb3___eca00624943fcf00c2d290325c9f1ba1.jpg",
+        "score": 6,
+        "snippet": "<img title=\"\" sizes=\"\" srcSet=\"\" src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/e5b7867e-8357-4945-80f3-7ba823be5bb3___eca00624943fcf00c2d290325c9f1ba1.jpg\" alt=\"\" class=\"vtex-slider-layout-0-x-imageElement vtex-slider-layout-0-x-imageElement--carousel-home vtex-store-com"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/0bc61be8-e9f1-484a-92f7-5b3edd247ade___52e327801cfb61671409d458ddae9c26.svg",
+        "score": 6,
+        "snippet": "<img crossorigin=\"anonymous\" class=\"lazyload vtex-render-runtime-8-x-lazyload\" data-src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/0bc61be8-e9f1-484a-92f7-5b3edd247ade___52e327801cfb61671409d458ddae9c26.svg\" loading=\"lazy\"/>"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/17fbc539-6bce-4626-ae09-9b1bc546213f___00f43da7d05e81c6d3e8be3b209838a4.svg",
+        "score": 6,
+        "snippet": "<img crossorigin=\"anonymous\" class=\"lazyload vtex-render-runtime-8-x-lazyload\" data-src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/17fbc539-6bce-4626-ae09-9b1bc546213f___00f43da7d05e81c6d3e8be3b209838a4.svg\" loading=\"lazy\"/>"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/7dfa1abf-86ad-40d0-84c3-25a9e7c15ded___084dd4038c2d84b283b31c765e2b2290.svg",
+        "score": 6,
+        "snippet": "<img crossorigin=\"anonymous\" class=\"lazyload vtex-render-runtime-8-x-lazyload\" data-src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/7dfa1abf-86ad-40d0-84c3-25a9e7c15ded___084dd4038c2d84b283b31c765e2b2290.svg\" loading=\"lazy\"/>"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/e127583f-b272-4411-a946-ab1e2eb1a390___3db604122f89f810bb3505a94e9935d7.svg",
+        "score": 6,
+        "snippet": "<img crossorigin=\"anonymous\" class=\"lazyload vtex-render-runtime-8-x-lazyload\" data-src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/e127583f-b272-4411-a946-ab1e2eb1a390___3db604122f89f810bb3505a94e9935d7.svg\" loading=\"lazy\"/>"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/ea3e3441-65de-4c2a-8ea4-03ddbf864260___b91a6bfba579220192a4a3a4bbeff1ef.svg",
+        "score": 6,
+        "snippet": "<img crossorigin=\"anonymous\" class=\"lazyload vtex-render-runtime-8-x-lazyload\" data-src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/ea3e3441-65de-4c2a-8ea4-03ddbf864260___b91a6bfba579220192a4a3a4bbeff1ef.svg\" loading=\"lazy\"/>"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/f2f08619-d10e-4bec-a955-bfe19302cbff___25d9de2718a5e0ca57c71e887a2ee236.svg",
+        "score": 6,
+        "snippet": "<img crossorigin=\"anonymous\" class=\"lazyload vtex-render-runtime-8-x-lazyload\" data-src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/f2f08619-d10e-4bec-a955-bfe19302cbff___25d9de2718a5e0ca57c71e887a2ee236.svg\" loading=\"lazy\"/>"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/3f670763-0433-4bf7-9706-f79f2fca0930___c13edd0a469e57dc9c78ade746da3307.svg",
+        "score": 6,
+        "snippet": "<img crossorigin=\"anonymous\" class=\"lazyload vtex-render-runtime-8-x-lazyload\" data-src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/3f670763-0433-4bf7-9706-f79f2fca0930___c13edd0a469e57dc9c78ade746da3307.svg\" loading=\"lazy\"/>"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/cd2985fe-dd63-4664-858e-2f949f79825d___664b4701bfabae4c8a09e684bb967c15.jpg",
+        "score": 6,
+        "snippet": "<img title=\"\" sizes=\"\" srcSet=\"\" src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/cd2985fe-dd63-4664-858e-2f949f79825d___664b4701bfabae4c8a09e684bb967c15.jpg\" alt=\"\" class=\"vtex-slider-layout-0-x-imageElement vtex-slider-layout-0-x-imageElement--carousel-home-unicef vtex-st"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/81d4afff-fa05-4326-9d5a-f97b78e7db72___d770139f9258284fe876ba7fd8f385ea.svg",
+        "score": 6,
+        "snippet": "<img class=\"vtex-slider-layout-0-x-infoCardImage vtex-slider-layout-0-x-infoCardImage--benefits\" src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/81d4afff-fa05-4326-9d5a-f97b78e7db72___d770139f9258284fe876ba7fd8f385ea.svg\" style=\"object-fit:cover\" alt=\"\" data-testid=\"half-i"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/f19109ed-6595-45e9-a69b-0130042d4324___52f0f3a159b917552bd608c0630e74e8.svg",
+        "score": 6,
+        "snippet": "<img class=\"vtex-slider-layout-0-x-infoCardImage vtex-slider-layout-0-x-infoCardImage--benefits\" src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/f19109ed-6595-45e9-a69b-0130042d4324___52f0f3a159b917552bd608c0630e74e8.svg\" style=\"object-fit:cover\" alt=\"\" data-testid=\"half-i"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/1bc362d1-9514-4a3e-8376-4fc6bc8c6ef0___202c04159fd8a18992dbd36031607e35.svg",
+        "score": 6,
+        "snippet": "<img class=\"vtex-slider-layout-0-x-infoCardImage vtex-slider-layout-0-x-infoCardImage--benefits\" src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/1bc362d1-9514-4a3e-8376-4fc6bc8c6ef0___202c04159fd8a18992dbd36031607e35.svg\" style=\"object-fit:cover\" alt=\"\" data-testid=\"half-i"
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/8fdccee3-80b8-444d-8993-6959c9a105ba___d2b0250fc9d5d9e6c1d5dba5dc725ac2.jpg",
+        "score": 6,
+        "snippet": "<img class=\"glamit-mimo-custom-components-0-x-infoSlider--item-img glamit-mimo-custom-components-0-x-infoSlider--item-img--featured\" src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/8fdccee3-80b8-444d-8993-6959c9a105ba___d2b0250fc9d5d9e6c1d5dba5dc725ac2.jpg\" alt=\"Fundación "
+      },
+      {
+        "url": "https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/c057b1bd-fb10-4033-8b87-8958850e33fe___bad5701c24877017feb922de8d260c88.jpg",
+        "score": 6,
+        "snippet": "<img class=\"glamit-mimo-custom-components-0-x-infoSlider--item-img glamit-mimo-custom-components-0-x-infoSlider--item-img--featured\" src=\"https://mimoar.vtexassets.com/assets/vtex.file-manager-graphql/images/c057b1bd-fb10-4033-8b87-8958850e33fe___bad5701c24877017feb922de8d260c88.jpg\" alt=\"Fundación "
+      }
+    ]
+  },
+  {
+    "id": "cheeky",
+    "site": "https://www.cheeky.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.cheeky.com.ar/assets/cheeky/main-logo-bfcec360949a4c0d02ad42d7506217e17d201d874d2ca63fa4ec18b8259014ae.svg",
+        "score": 19,
+        "snippet": "<img alt=\"Default main logo\" class=\"center header-main-logo\" src=\"https://www.cheeky.com.ar/assets/cheeky/main-logo-bfcec360949a4c0d02ad42d7506217e17d201d874d2ca63fa4ec18b8259014ae.svg\" />"
+      },
+      {
+        "url": "https://cheeky.powcdn.com/uploads/setting/cheeky_points_logo/1/solapa-cheeky-points_1782331147.jpg",
+        "score": 16,
+        "snippet": "<img alt='Cheeky Points' src='https://cheeky.powcdn.com/uploads/setting/cheeky_points_logo/1/solapa-cheeky-points_1782331147.jpg' style='width: 42px; height: auto; object-fit: contain;border-radius: 6px 0px 0px 6px;'>"
+      },
+      {
+        "url": "https://www.cheeky.com.ar/assets/cheeky/google-logo-3c17cb1f72966d911b7755dadf4c012d4fbae5fd3111c2d0a581ae031ef20544.svg",
+        "score": 16,
+        "snippet": "<img src=\"https://www.cheeky.com.ar/assets/cheeky/google-logo-3c17cb1f72966d911b7755dadf4c012d4fbae5fd3111c2d0a581ae031ef20544.svg\" alt=\"Google logo 3c17cb1f72966d911b7755dadf4c012d4fbae5fd3111c2d0a581ae031ef20544\" />"
+      },
+      {
+        "url": "https://www.cheeky.com.ar/assets/cheeky/logo-pow-c080f448ac7ec447c1000201dc4a5a95aa08f1aedb9b1181ed161d937339bcb5.svg",
+        "score": 16,
+        "snippet": "<img class=\"img-logo-pow\" src=\"https://www.cheeky.com.ar/assets/cheeky/logo-pow-c080f448ac7ec447c1000201dc4a5a95aa08f1aedb9b1181ed161d937339bcb5.svg\" alt=\"Logo pow c080f448ac7ec447c1000201dc4a5a95aa08f1aedb9b1181ed161d937339bcb5\" />"
+      },
+      {
+        "url": "https://www.cheeky.com.ar/assets/cheeky/cheeky-thumbnail-adbdfc5d9fdd57ee3779b922ad9077f06dde7158c732f17fb47267ab5a1c5628.jpg",
+        "score": 6,
+        "snippet": "<meta content='https://www.cheeky.com.ar/assets/cheeky/cheeky-thumbnail-adbdfc5d9fdd57ee3779b922ad9077f06dde7158c732f17fb47267ab5a1c5628.jpg' property='og:image'>"
+      },
+      {
+        "url": "https://cheeky.powcdn.com/uploads/setting/cheeky_points_banner/1/bg-cheeky-points_1782331147.jpg",
+        "score": 6,
+        "snippet": "<img alt='Cheeky Points pop up banner' class='cheeky-points-sidebar__banner-image' src='https://cheeky.powcdn.com/uploads/setting/cheeky_points_banner/1/bg-cheeky-points_1782331147.jpg' style='width: 220px; height: 44px; object-fit: cover;'>"
+      },
+      {
+        "url": "https://www.cheeky.com.ar/assets/cheeky/close-90c5141344771ca4c9e5ac3a455a891a10432771de6438c79bc3245b83961a97.svg",
+        "score": 6,
+        "snippet": "<img src=\"https://www.cheeky.com.ar/assets/cheeky/close-90c5141344771ca4c9e5ac3a455a891a10432771de6438c79bc3245b83961a97.svg\" alt=\"Close 90c5141344771ca4c9e5ac3a455a891a10432771de6438c79bc3245b83961a97\" />"
+      },
+      {
+        "url": "https://cheeky.powcdn.com/uploads/category/dropdown_image_one/3/4_9_1784224737.jpg",
+        "score": 6,
+        "snippet": "<img class=\"img-responsive \" src=\"https://cheeky.powcdn.com/uploads/category/dropdown_image_one/3/4_9_1784224737.jpg\" alt=\"4 9 1784224737\" />"
+      },
+      {
+        "url": "https://cheeky.powcdn.com/uploads/category/dropdown_image_one/4/3_11_1784224770.jpg",
+        "score": 6,
+        "snippet": "<img class=\"img-responsive \" src=\"https://cheeky.powcdn.com/uploads/category/dropdown_image_one/4/3_11_1784224770.jpg\" alt=\"3 11 1784224770\" />"
+      },
+      {
+        "url": "https://cheeky.powcdn.com/uploads/category/dropdown_image_one/341/5_9_1784224903.jpg",
+        "score": 6,
+        "snippet": "<img class=\"img-responsive \" src=\"https://cheeky.powcdn.com/uploads/category/dropdown_image_one/341/5_9_1784224903.jpg\" alt=\"5 9 1784224903\" />"
+      },
+      {
+        "url": "https://cheeky.powcdn.com/uploads/category/dropdown_image_one/342/6_3_1_1784224947.jpg",
+        "score": 6,
+        "snippet": "<img class=\"img-responsive \" src=\"https://cheeky.powcdn.com/uploads/category/dropdown_image_one/342/6_3_1_1784224947.jpg\" alt=\"6 3 1 1784224947\" />"
+      },
+      {
+        "url": "https://cheeky.powcdn.com/uploads/category/dropdown_image_one/1/1_20_1784224816.jpg",
+        "score": 6,
+        "snippet": "<img class=\"img-responsive \" src=\"https://cheeky.powcdn.com/uploads/category/dropdown_image_one/1/1_20_1784224816.jpg\" alt=\"1 20 1784224816\" />"
+      },
+      {
+        "url": "https://cheeky.powcdn.com/uploads/category/dropdown_image_one/2/2_18_1784224855.jpg",
+        "score": 6,
+        "snippet": "<img class=\"img-responsive \" src=\"https://cheeky.powcdn.com/uploads/category/dropdown_image_one/2/2_18_1784224855.jpg\" alt=\"2 18 1784224855\" />"
+      },
+      {
+        "url": "https://cheeky.powcdn.com/uploads/setting/popup_image_url/1/a726e6ae47973889497da1387d081384_1786458345.jpg",
+        "score": 6,
+        "snippet": "<img class=\"img-responsive hidden-xs\" src=\"https://cheeky.powcdn.com/uploads/setting/popup_image_url/1/a726e6ae47973889497da1387d081384_1786458345.jpg\" alt=\"A726e6ae47973889497da1387d081384 1786458345\" />"
+      },
+      {
+        "url": "https://cheeky.powcdn.com/uploads/setting/popup_image_mobile_url/1/8d431cec75e1f3a33d5728d409a10d9d_1786458345.jpg",
+        "score": 6,
+        "snippet": "<img class=\"img-responsive hidden-sm hidden-md hidden-lg\" src=\"https://cheeky.powcdn.com/uploads/setting/popup_image_mobile_url/1/8d431cec75e1f3a33d5728d409a10d9d_1786458345.jpg\" alt=\"8d431cec75e1f3a33d5728d409a10d9d 1786458345\" />"
+      }
+    ]
+  },
+  {
+    "id": "cardon",
+    "site": "https://www.cardon.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://acdn-us.mitiendanube.com/stores/006/792/168/themes/common/logo-8506466112722688655-1779541269-17fa774f270075904560e2f5069c1acf1779541269-640-0.webp",
+        "score": 16,
+        "snippet": "<img src=\"//acdn-us.mitiendanube.com/stores/006/792/168/themes/common/logo-8506466112722688655-1779541269-17fa774f270075904560e2f5069c1acf1779541269-640-0.webp\" alt=\"CARDON | Tiempo de Descuento hasta 50% Off\" class=\"logo-img transition-soft logo-img-medium custom-logo-img\" width=\"575\" height=\"230\" "
+      },
+      {
+        "url": "https://d2az8otjr0j19j.cloudfront.net/templates/006/792/168/twig/static/images/logo-cardon-black.png",
+        "score": 16,
+        "snippet": "<img src=\"//d2az8otjr0j19j.cloudfront.net/templates/006/792/168/twig/static/images/logo-cardon-black.png\" alt=\"CARDON | Tiempo de Descuento hasta 50% Off\" width=\"93px\"/>"
+      },
+      {
+        "url": "https://acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/img-8685535152013983782-1779389800-21a53c2f6073fbfd519c3e145d330bc21779389800.png?7090185841877656078",
+        "score": 11,
+        "snippet": "<img src=\"//acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/img-8685535152013983782-1779389800-21a53c2f6073fbfd519c3e145d330bc21779389800.png?7090185841877656078\" loading=\"lazy\" alt=\"CARDON | Tiempo de Descuento hasta 50% Off\" title=\"CARDON | Tiempo de Descuento hasta 50% Off\" class=\"foot"
+      },
+      {
+        "url": "http://acdn-us.mitiendanube.com/stores/006/792/168/themes/common/logo-8506466112722688655-1779541269-17fa774f270075904560e2f5069c1acf1779541269.png?0",
+        "score": 10,
+        "snippet": "<meta property=\"og:image\" content=\"http://acdn-us.mitiendanube.com/stores/006/792/168/themes/common/logo-8506466112722688655-1779541269-17fa774f270075904560e2f5069c1acf1779541269.png?0\" />"
+      },
+      {
+        "url": "https://acdn-us.mitiendanube.com/stores/006/792/168/themes/common/logo-8506466112722688655-1779541269-17fa774f270075904560e2f5069c1acf1779541269.png?0",
+        "score": 10,
+        "snippet": "<meta property=\"og:image:secure_url\" content=\"https://acdn-us.mitiendanube.com/stores/006/792/168/themes/common/logo-8506466112722688655-1779541269-17fa774f270075904560e2f5069c1acf1779541269.png?0\" />"
+      },
+      {
+        "url": "https://acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/2-img-6925652858214060143-1786124915-3c20613083b7b5b15c39ced071fc7e861786124915-1024-1024.webp?7090185841877656078",
+        "score": 10,
+        "snippet": "<img src=\"//acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/2-img-6925652858214060143-1786124915-3c20613083b7b5b15c39ced071fc7e861786124915-1024-1024.webp?7090185841877656078\" class=\"section-two-logo\" alt=\"\"/>"
+      },
+      {
+        "url": "https://acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/slide-1787238724881-2838926803-9edefea18694b7fe9bdfdd283e023efa1787238725.jpg?7090185841877656078",
+        "score": 6,
+        "snippet": "<img src=\"//acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/slide-1787238724881-2838926803-9edefea18694b7fe9bdfdd283e023efa1787238725.jpg?7090185841877656078\" alt=\"ANGUS por CARDON\" class=\"custom-menu-megamenu-image\" width=\"240\" height=\"300\" loading=\"lazy\">"
+      },
+      {
+        "url": "https://acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/slide-1787238724882-1526213787-9edefea18694b7fe9bdfdd283e023efa1787238725.jpg?7090185841877656078",
+        "score": 6,
+        "snippet": "<img src=\"//acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/slide-1787238724882-1526213787-9edefea18694b7fe9bdfdd283e023efa1787238725.jpg?7090185841877656078\" alt=\"ANGUS por CARDON\" class=\"custom-menu-mobile-image\" loading=\"lazy\">"
+      },
+      {
+        "url": "https://img.youtube.com/vi_webp/fLl_UaU6OR4/maxresdefault.webp",
+        "score": 6,
+        "snippet": "<img class=\"home-video-image lazyload fade-in\" data-src='https://img.youtube.com/vi_webp/fLl_UaU6OR4/maxresdefault.webp' alt=\"Video de CARDON | Tiempo de Descuento hasta 50% Off\" />"
+      },
+      {
+        "url": "https://img.youtube.com/vi_webp/-U5zcEWa75c/maxresdefault.webp",
+        "score": 6,
+        "snippet": "<img class=\"home-video-image lazyload fade-in\" data-src='https://img.youtube.com/vi_webp/-U5zcEWa75c/maxresdefault.webp' alt=\"Video de CARDON | Tiempo de Descuento hasta 50% Off\" />"
+      },
+      {
+        "url": "https://d26lpennugtm8s.cloudfront.net/assets/common/img/logos/payment/new_logos_payment/nuvempago@2x.png",
+        "score": 5,
+        "snippet": "<meta name=\"nuvempay-logo\" content=\"//d26lpennugtm8s.cloudfront.net/assets/common/img/logos/payment/new_logos_payment/nuvempago@2x.png\" />"
+      },
+      {
+        "url": "https://acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/1-img-9201079955468081111-1786125164-a0c678a59e1ab8999bd47fb10eb90d1d1786125165-480-0.jpg?7090185841877656078",
+        "score": 0,
+        "snippet": "<img src=\"//acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/1-img-9201079955468081111-1786125164-a0c678a59e1ab8999bd47fb10eb90d1d1786125165-480-0.jpg?7090185841877656078\" srcset=\"//acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/1-img-9201079955468081111-1786125164-a0c678a59e1a"
+      },
+      {
+        "url": "https://acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/1-img-1258185782660648417-1786125165-70fed5e496d1c93a8785cf60b39efec71786125165-480-0.jpg?7090185841877656078",
+        "score": 0,
+        "snippet": "<img src=\"//acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/1-img-1258185782660648417-1786125165-70fed5e496d1c93a8785cf60b39efec71786125165-480-0.jpg?7090185841877656078\" srcset=\"//acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/1-img-1258185782660648417-1786125165-70fed5e496d1"
+      },
+      {
+        "url": "https://acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/slide-1779392439365-3383553260-069f35fb316afdf690394cc9f20fa7841779392441.jpg?7090185841877656078",
+        "score": 0,
+        "snippet": "<img src=\"//acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/slide-1779392439365-3383553260-069f35fb316afdf690394cc9f20fa7841779392441.jpg?7090185841877656078\" alt=\"Mujer\" class=\"custom-menu-mobile-image\" loading=\"lazy\">"
+      },
+      {
+        "url": "https://acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/slide-1779392439365-1707759846-f2219c3bc5597aeb255e116bcd5fe3af1779392441.jpg?7090185841877656078",
+        "score": 0,
+        "snippet": "<img src=\"//acdn-us.mitiendanube.com/stores/006/792/168/themes/morelia/slide-1779392439365-1707759846-f2219c3bc5597aeb255e116bcd5fe3af1779392441.jpg?7090185841877656078\" alt=\"HOMBRE\" class=\"custom-menu-mobile-image\" loading=\"lazy\">"
+      }
+    ]
+  },
+  {
+    "id": "pagina-12",
+    "site": "https://www.pagina12.com.ar/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://www.pagina12.com.ar/pf//resources/p12logo-50-anos-del-golpe-desktop.svg?d=129",
+        "score": 16,
+        "snippet": "<img src=\"/pf//resources/p12logo-50-anos-del-golpe-desktop.svg?d=129\" alt=\"Pagina 12\" class=\"logo-primary\" data-chromatic=\"ignore\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf/resources/p12/p12-label/label_logo_socios.svg?d=129",
+        "score": 16,
+        "snippet": "<img src=\"/pf/resources/p12/p12-label/label_logo_socios.svg?d=129\" alt=\"Logo socios\" class=\"label-socios svg-logo\" data-chromatic=\"ignore\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf/resources/p12/p12-label/label_logo_opinion.svg?d=129",
+        "score": 16,
+        "snippet": "<img src=\"/pf/resources/p12/p12-label/label_logo_opinion.svg?d=129\" alt=\"Logo opinion\" class=\"label-opinion svg-logo\" data-chromatic=\"ignore\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf/resources/p12/p12-label/label_logo_cultura-y-espectaculos.svg?d=129",
+        "score": 16,
+        "snippet": "<img src=\"/pf/resources/p12/p12-label/label_logo_cultura-y-espectaculos.svg?d=129\" alt=\"Logo cultura-y-espectaculos\" class=\"label-cultura-y-espectaculos svg-logo\" data-chromatic=\"ignore\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf/resources/p12/p12-label/label_logo_recordatorios.svg?d=129",
+        "score": 16,
+        "snippet": "<img src=\"/pf/resources/p12/p12-label/label_logo_recordatorios.svg?d=129\" alt=\"Logo recordatorios\" class=\"label-recordatorios svg-logo\" data-chromatic=\"ignore\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf/resources/750/750_logo.svg?d=129",
+        "score": 16,
+        "snippet": "<img class=\"p12750MiniPlayer__logoRight\" src=\"/pf/resources/750/750_logo.svg?d=129\" alt=\"LA750\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf/resources/p12/p12-label/label_logo_am750.svg?d=129",
+        "score": 16,
+        "snippet": "<img src=\"/pf/resources/p12/p12-label/label_logo_am750.svg?d=129\" alt=\"Logo am750\" class=\"label-am750 svg-logo\" data-chromatic=\"ignore\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf/resources/p12/p12-label/label_logo_no.svg?d=129",
+        "score": 16,
+        "snippet": "<img src=\"/pf/resources/p12/p12-label/label_logo_no.svg?d=129\" alt=\"Logo no\" class=\"label-no svg-logo\" data-chromatic=\"ignore\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf//resources/grupo-octubre-logo.svg?d=129",
+        "score": 16,
+        "snippet": "<img src=\"/pf//resources/grupo-octubre-logo.svg?d=129\" alt=\"Pagina 12\" class=\"logo-grupo-octubre\" data-chromatic=\"ignore\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf//resources/p12logo-white.svg?d=129",
+        "score": 16,
+        "snippet": "<img src=\"/pf//resources/p12logo-white.svg?d=129\" alt=\"Pagina 12\" class=\"logo-negative\" data-chromatic=\"ignore\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf/resources/p12/app-logo/app-logo-android.svg?d=129",
+        "score": 16,
+        "snippet": "<img src=\"/pf/resources/p12/app-logo/app-logo-android.svg?d=129\" alt=\"Descargar la app de Página/12\" class=\"android-app\" data-chromatic=\"ignore\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf/resources/p12/app-logo/app-logo-apple.svg?d=129",
+        "score": 16,
+        "snippet": "<img src=\"/pf/resources/p12/app-logo/app-logo-apple.svg?d=129\" alt=\"Descargar la app de Página/12\" class=\"apple-app\" data-chromatic=\"ignore\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&width=1200",
+        "score": 16,
+        "snippet": "<meta name=\"twitter:image\" content=\"https://www.pagina12.com.ar/resizer/v2/https%3A%2F%2Fwww.pagina12.com.ar%2Fresources%2Fp12logo.svg?auth=811d0fc63a912d1f8dc56b650f3a0054e089ac9c81bfee069a62717e10cbb54a&amp;width=1200\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf/resources/p12/social-icons/facebook-outlined-negative.svg?d=129",
+        "score": 6,
+        "snippet": "<img alt=\"Facebook\" class=\"social-facebook small \" src=\"/pf/resources/p12/social-icons/facebook-outlined-negative.svg?d=129\"/>"
+      },
+      {
+        "url": "https://www.pagina12.com.ar/pf/resources/p12/social-icons/instagram-outlined-negative.svg?d=129",
+        "score": 6,
+        "snippet": "<img alt=\"Instagram\" class=\"social-instagram small \" src=\"/pf/resources/p12/social-icons/instagram-outlined-negative.svg?d=129\"/>"
+      }
+    ]
+  },
+  {
+    "id": "lemon-cash",
+    "site": "https://lemon.me/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://framerusercontent.com/images/oY7vruOorqAA7MnBcgpFi2BpIg.png",
+        "score": 0,
+        "snippet": "<link href=\"https://framerusercontent.com/images/oY7vruOorqAA7MnBcgpFi2BpIg.png\" rel=\"icon\" media=\"(prefers-color-scheme: dark)\">"
+      },
+      {
+        "url": "https://framerusercontent.com/images/OvIZIalBpLCoB7ZBtsPgUsT3ic.png",
+        "score": 0,
+        "snippet": "<link rel=\"apple-touch-icon\" href=\"https://framerusercontent.com/images/OvIZIalBpLCoB7ZBtsPgUsT3ic.png\">"
+      },
+      {
+        "url": "https://framerusercontent.com/assets/NPjFu7M92ZQtTlUmbOwGTiCMkE.jpg",
+        "score": 0,
+        "snippet": "<meta name=\"twitter:image\" content=\"https://framerusercontent.com/assets/NPjFu7M92ZQtTlUmbOwGTiCMkE.jpg\">"
+      },
+      {
+        "url": "https://framerusercontent.com/images/D2WqVrKC924v1tDNnfuBLBYq2I.svg?width=512&height=512",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" width=\"512\" height=\"512\" src=\"https://framerusercontent.com/images/D2WqVrKC924v1tDNnfuBLBYq2I.svg?width=512&amp;height=512\" alt style=\"display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover\">"
+      },
+      {
+        "url": "https://framerusercontent.com/images/RqtIPgbBZ0pPXGRdb5DpO8Z96bI.png?width=508&height=444",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" loading=\"lazy\" width=\"508\" height=\"444\" src=\"https://framerusercontent.com/images/RqtIPgbBZ0pPXGRdb5DpO8Z96bI.png?width=508&amp;height=444\" alt style=\"display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:fill\">"
+      },
+      {
+        "url": "https://framerusercontent.com/images/dGalb4Buvz2TuyZX1lEm0t2K63E.webp?width=734&height=1147",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" loading=\"lazy\" width=\"734\" height=\"1147\" sizes=\"(min-width: 1440px) 351.9616px, (min-width: 1200px) and (max-width: 1439.98px) 351.9616px, (min-width: 1000px) and (max-width: 1199.98px) 351.9616px, (min-width: 810px) and (max-width: 999.98px) 259.1718px, (max-width: 809.98px) 2"
+      },
+      {
+        "url": "https://framerusercontent.com/images/2UI0a3Rk26vUmXfwqDcybSCKeY.png?width=800&height=837",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" loading=\"lazy\" width=\"800\" height=\"837\" sizes=\"(min-width: 1440px) max(max((min(max(100vw - 128px, 1px), 1200px) - 80px) / 2, 1px) * 1, 1px), (min-width: 1000px) and (max-width: 1199.98px) min(max(min(max(100vw - 128px, 1px), 1200px) * 1, 1px), 400px), (min-width: 810px) and (m"
+      },
+      {
+        "url": "https://framerusercontent.com/images/e6hIfFWwf8QDEc9ZvmTZtFKJtY.png?width=512&height=512",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" width=\"512\" height=\"512\" src=\"https://framerusercontent.com/images/e6hIfFWwf8QDEc9ZvmTZtFKJtY.png?width=512&amp;height=512\" alt style=\"display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover\">"
+      },
+      {
+        "url": "https://framerusercontent.com/images/1XCAC5HWvHiyM6zA4nbR1QvaphA.png?width=400&height=400",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" width=\"400\" height=\"400\" src=\"https://framerusercontent.com/images/1XCAC5HWvHiyM6zA4nbR1QvaphA.png?width=400&amp;height=400\" alt style=\"display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover\">"
+      },
+      {
+        "url": "https://framerusercontent.com/images/XcQQaP0DLAis9NfOQnpJycLdDFg.webp?width=518&height=518",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" width=\"518\" height=\"518\" sizes=\"(min-width: 1440px) 33px, (min-width: 1200px) and (max-width: 1439.98px) 33px, (min-width: 1000px) and (max-width: 1199.98px) 33px, (min-width: 810px) and (max-width: 999.98px) 33px, (max-width: 809.98px) 33px\" srcset=\"https://framerusercontent.c"
+      },
+      {
+        "url": "https://framerusercontent.com/images/uxDnY8hROuvcOJGsuEn3E91vA5g.webp?width=200&height=200",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" width=\"200\" height=\"200\" src=\"https://framerusercontent.com/images/uxDnY8hROuvcOJGsuEn3E91vA5g.webp?width=200&amp;height=200\" alt style=\"display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover\">"
+      },
+      {
+        "url": "https://framerusercontent.com/images/C1AtTT6j5zfPXT3DYUWiIbQFOV0.webp?width=1740&height=1740",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" width=\"1740\" height=\"1740\" sizes=\"(min-width: 1440px) 33px, (min-width: 1200px) and (max-width: 1439.98px) 33px, (min-width: 1000px) and (max-width: 1199.98px) 33px, (min-width: 810px) and (max-width: 999.98px) 33px, (max-width: 809.98px) 33px\" srcset=\"https://framerusercontent"
+      },
+      {
+        "url": "https://framerusercontent.com/images/kafkwujIAxECEvVko7GCrdAiZnE.png?width=400&height=400",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" width=\"400\" height=\"400\" src=\"https://framerusercontent.com/images/kafkwujIAxECEvVko7GCrdAiZnE.png?width=400&amp;height=400\" alt style=\"display:block;width:100%;height:100%;border-radius:inherit;corner-shape:inherit;object-position:center;object-fit:cover\">"
+      },
+      {
+        "url": "https://framerusercontent.com/images/wgHE3YbO8a70QhoRGGQ4HEFoko.webp?width=800&height=800",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" loading=\"lazy\" width=\"800\" height=\"800\" sizes=\"(min-width: 1440px) max((min(max(100vw - 128px, 1px), 1200px) - 78px) / 2, 1px), (min-width: 1200px) and (max-width: 1439.98px) max((min(max(100vw - 128px, 1px), 1200px) - 78px) / 2, 1px), (min-width: 1000px) and (max-width: 1199.9"
+      },
+      {
+        "url": "https://framerusercontent.com/images/I5OBmzfsuauzfGwMBFmtNCuX8g.png?width=718&height=754",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" loading=\"lazy\" width=\"718\" height=\"754\" sizes=\"(min-width: 1440px) max(max(min(max(100vw - 128px, 1px), 1201px) / 2, 1px) * 1, 1px), (min-width: 1200px) and (max-width: 1439.98px) max(max(min(max(100vw - 128px, 1px), 1201px) / 2, 1px) * 1, 1px), (min-width: 1000px) and (max-wid"
+      }
+    ]
+  },
+  {
+    "id": "fv",
+    "site": "https://fvsa.com/",
+    "status": 200,
+    "candidates": [
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2025/11/logo-FV-blanco2.png",
+        "score": 10,
+        "snippet": "<img src=\"https://fvsa.com/wp-content/uploads/2025/11/logo-FV-blanco2.png\" alt=\"FV - Grifería de alta tecnología\" />"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2025/11/Web_Logo2025_120.png",
+        "score": 10,
+        "snippet": "<img width=\"120\" height=\"119\" src=\"https://fvsa.com/wp-content/uploads/2025/11/Web_Logo2025_120.png\" class=\"image wp-image-57095 attachment-full size-full\" alt=\"\" style=\"max-width: 100%; height: auto;\" decoding=\"async\" loading=\"lazy\" srcset=\"https://fvsa.com/wp-content/uploads/2025/11/Web_Logo2025_1"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2019/05/logos_extranet_construya.png",
+        "score": 10,
+        "snippet": "<img width=\"75\" height=\"34\" src=\"https://fvsa.com/wp-content/uploads/2019/05/logos_extranet_construya.png\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"logos_extranet_construya\" decoding=\"async\" loading=\"lazy\" />"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2019/05/logos_extranet_ferrum.png",
+        "score": 10,
+        "snippet": "<img width=\"75\" height=\"34\" src=\"https://fvsa.com/wp-content/uploads/2019/05/logos_extranet_ferrum.png\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"logos_extranet_ferrum\" decoding=\"async\" loading=\"lazy\" />"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2019/05/logos_extranet_Offit.png",
+        "score": 10,
+        "snippet": "<img width=\"75\" height=\"34\" src=\"https://fvsa.com/wp-content/uploads/2019/05/logos_extranet_Offit.png\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"logos_extranet_Offit\" decoding=\"async\" loading=\"lazy\" />"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2019/05/logos_extranet_AreaAndina.png",
+        "score": 10,
+        "snippet": "<img width=\"75\" height=\"34\" src=\"https://fvsa.com/wp-content/uploads/2019/05/logos_extranet_AreaAndina.png\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"logos_extranet_AreaAndina\" decoding=\"async\" loading=\"lazy\" />"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2019/05/logos_extranet_DosAnclas.png",
+        "score": 10,
+        "snippet": "<img width=\"75\" height=\"34\" src=\"https://fvsa.com/wp-content/uploads/2019/05/logos_extranet_DosAnclas.png\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"logos_extranet_DosAnclas\" decoding=\"async\" loading=\"lazy\" />"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2025/10/Logo_Zentraly2.png",
+        "score": 10,
+        "snippet": "<img width=\"75\" height=\"34\" src=\"https://fvsa.com/wp-content/uploads/2025/10/Logo_Zentraly2.png\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"Logo_Zentraly2\" decoding=\"async\" loading=\"lazy\" />"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2026/01/logos_webFV_PiedraGrande.png",
+        "score": 10,
+        "snippet": "<img width=\"75\" height=\"34\" src=\"https://fvsa.com/wp-content/uploads/2026/01/logos_webFV_PiedraGrande.png\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"logos_webFV_PiedraGrande\" decoding=\"async\" loading=\"lazy\" />"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2019/05/logos_extranet_peisa.png",
+        "score": 10,
+        "snippet": "<img width=\"75\" height=\"34\" src=\"https://fvsa.com/wp-content/uploads/2019/05/logos_extranet_peisa.png\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"logos_extranet_peisa\" decoding=\"async\" loading=\"lazy\" />"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2026/06/logoweb_franz.png",
+        "score": 10,
+        "snippet": "<img width=\"75\" height=\"34\" src=\"https://fvsa.com/wp-content/uploads/2026/06/logoweb_franz.png\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"logoweb_franz\" decoding=\"async\" loading=\"lazy\" />"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2026/07/logoweb_Fresh.png",
+        "score": 10,
+        "snippet": "<img width=\"75\" height=\"34\" src=\"https://fvsa.com/wp-content/uploads/2026/07/logoweb_Fresh.png\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"logoweb_Fresh\" decoding=\"async\" loading=\"lazy\" />"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+        "score": 0,
+        "snippet": "<img decoding=\"async\" src=\"//fvsa.com/wp-content/plugins/revslider/public/assets/assets/dummy.png\" alt=\"\" class=\"tp-rs-img rs-lazyload\" width=\"800\" height=\"800\" data-lazyload=\"//fvsa.com/wp-content/uploads/2026/03/FV_Banner_Lavatorio_IR_Mobile_800x800_Texto_1_FEB26.jpg\" data-no-retina>"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2026/07/HALO-1.jpg",
+        "score": 0,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"1200\" height=\"1200\" src=\"https://fvsa.com/wp-content/uploads/2026/07/HALO-1.jpg\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"HALO (1)\" srcset=\"https://fvsa.com/wp-content/uploads/2026/07/HALO-1.jpg 1200w, https://fvsa.com/wp-content/uploads/2"
+      },
+      {
+        "url": "https://fvsa.com/wp-content/uploads/2026/07/INOXS_1_4_final.jpg",
+        "score": 0,
+        "snippet": "<img loading=\"lazy\" decoding=\"async\" width=\"1200\" height=\"1200\" src=\"https://fvsa.com/wp-content/uploads/2026/07/INOXS_1_4_final.jpg\" class=\"vc_single_image-img attachment-full\" alt=\"\" title=\"INOXS_1_4_final\" srcset=\"https://fvsa.com/wp-content/uploads/2026/07/INOXS_1_4_final.jpg 1200w, https://fvsa"
+      }
+    ]
+  }
+]
